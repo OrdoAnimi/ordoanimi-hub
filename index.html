@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OrdoAnimi &mdash; Enterprise Architecture &amp; Technology Strategy</title>
-<meta name="description" content="OrdoAnimi is an independent enterprise architecture and technology strategy practice — architectural clarity, governance and executable outcomes for CIOs, CTOs and executive leadership. Brisbane &amp; global.">
+<meta name="description" content="OrdoAnimi is an independent enterprise architecture and technology strategy practice — decision rights, design authority and programme assurance for CIOs and executive leadership. Brisbane &amp; global.">
 <link rel="canonical" href="https://www.ordoanimi.com/">
 <meta property="og:title" content="OrdoAnimi — Enterprise Architecture &amp; Technology Strategy">
 <meta property="og:description" content="Clarity. Governance. Execution. An independent enterprise architecture and technology strategy practice — Brisbane &amp; global.">
@@ -182,6 +182,19 @@ footer{background:var(--ink);border-top:3px solid var(--gilt)}
 .sec-dark .sec-head h2{color:var(--paper)}
 .sec-dark .sec-head p{color:var(--surface-2)}
 .sec-dark .label{color:var(--gilt-light)}
+
+/* engagement menu */
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem;margin-top:2.2rem}
+.offer{background:var(--paper);border:1px solid var(--border);border-top:3px solid var(--gilt);border-radius:0 0 8px 8px;padding:1.7rem 1.6rem;display:flex;flex-direction:column;gap:0.6rem}
+.offer .who{font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.1em;color:var(--gilt-deep)}
+.offer h3{font-family:'Playfair Display',serif;font-size:1.18rem;font-weight:600;color:var(--ink);line-height:1.2}
+.offer p{font-size:0.94rem;color:var(--muted);line-height:1.6}
+.offer .price{margin-top:auto;font-family:'DM Mono',monospace;font-size:0.8rem;color:var(--ink);background:var(--surface-2);border-radius:5px;padding:0.55rem 0.75rem}
+.offer-more{margin-top:1.4rem;border-top:1px solid var(--border);padding-top:1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 1.8rem;font-size:0.92rem}
+.offer-more div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--border);padding:0.45rem 0}
+.offer-more span:last-child{font-family:'DM Mono',monospace;font-size:0.74rem;color:var(--gilt-deep);white-space:nowrap}
+.indep{margin-top:1.6rem;font-family:'DM Mono',monospace;font-size:0.76rem;letter-spacing:0.03em;color:var(--muted)}
+.sec-foot{margin-top:2rem}
 </style>
 </head>
 <body>
@@ -193,9 +206,9 @@ footer{background:var(--ink);border-top:3px solid var(--gilt)}
     <label for="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">&#9776;</label>
     <ul class="nav-links">
       <li><a href="#delivery">Delivery</a></li>
-      <li><a href="#work">Framework</a></li>
-      <li><a href="https://framework.ordoanimi.com/publications">Publications</a></li>
-      <li><a href="#contact" class="btn gold" style="padding:0.45rem 0.95rem;font-size:0.82rem">Engage</a></li>
+      <li><a href="#services">Engage</a></li>
+      <li><a href="/writing">Writing</a></li>
+      <li><a href="#contact" class="btn gold" style="padding:0.45rem 0.95rem;font-size:0.82rem">Contact</a></li>
     </ul>
   </div>
 </nav>
@@ -216,7 +229,7 @@ footer{background:var(--ink);border-top:3px solid var(--gilt)}
 <header>
   <img class="brand-watermark" src="/oa-mark.png" alt="" aria-hidden="true">
   <div class="hero">
-    <span class="avail"><span class="dot"></span>Independent practice &middot; engagements open, Brisbane &amp; remote</span>
+    <span class="avail"><span class="dot"></span>Available from January 2027 &middot; one engagement</span>
     <h1>Architecture that enables execution.</h1>
     <p class="lead"><strong>OrdoAnimi</strong> is an independent enterprise architecture and technology strategy practice &mdash; partnering directly with CIOs, CTOs and executive leadership to establish architectural clarity across complex technology and transformation. We hold the architectural decisions through executive governance, so technology investment aligns with business strategy, security and long-term operational outcomes.</p>
     <p class="hero-role">Enterprise Architecture &middot; Technology Strategy &middot; Executive Advisory &middot; Brisbane &amp; Remote</p>
@@ -224,14 +237,14 @@ footer{background:var(--ink);border-top:3px solid var(--gilt)}
       <a class="btn gold" href="#contact">Discuss an engagement</a>
       <a class="btn ghost" href="#delivery">See the delivery record</a>
     </div>
-    <p class="principal">Led by <strong>Phil Myint</strong> &mdash; Principal Solution Architect &middot; Design Authority &middot; Enterprise &amp; Infrastructure Architecture &middot; <a href="https://myint.ordoanimi.com/">profile &amp; résumé &rarr;</a></p>
+    <p class="principal">Led by <strong>Phil Myint</strong> &mdash; Transformation &amp; Enterprise Architect &middot; Design Authority &middot; Architecture Governance &middot; <a href="https://myint.ordoanimi.com/">profile &amp; r&eacute;sum&eacute; &rarr;</a></p>
   </div>
 </header>
 
 <div class="stats">
   <div class="stats-in">
     <div class="stat"><b>4M&rarr;25M</b><span>users scaled on one platform</span></div>
-    <div class="stat"><b>1,300+</b><span>users migrated, zero disruption</span></div>
+    <div class="stat"><b>1,300+</b><span>numbers ported, zero disruption</span></div>
     <div class="stat"><b>25%+</b><span>operational cost reduction</span></div>
     <div class="stat"><b>50+</b><span>sites &middot; 14 data centres</span></div>
   </div>
@@ -245,6 +258,42 @@ footer{background:var(--ink);border-top:3px solid var(--gilt)}
       <p>Cloud, AI and transformation programmes rarely fail because of the technology. They fail because the architecture cannot support the decisions being made &mdash; ownership fragments, governance lives in documents instead of operating practice, and delivery teams inherit a target no one can actually build. That is where we engage: decision rights defined, governance that operates in practice, business and technology strategy aligned, and an executable target architecture delivery teams can implement.</p>
     </div>
     <p class="pledge">We don&rsquo;t produce architectural presentations. We build architecture that enables execution.</p>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="label">Ways to engage</p>
+      <h2>Three ways to start.</h2>
+      <p>Fixed scope, fixed price, or a monthly retainer. The diagnostic is the usual entry point &mdash; small enough to approve without procurement, and it produces a decision-ready artefact.</p>
+    </div>
+    <div class="offers">
+      <div class="offer">
+        <span class="who">For a CIO with a drifting programme</span>
+        <h3>Architecture Diagnostic</h3>
+        <p>Two to three weeks to establish what the architecture actually is, where decisions are not being owned, and what has to change first.</p>
+        <span class="price">A$12,000 fixed &middot; 2&ndash;3 weeks</span>
+      </div>
+      <div class="offer">
+        <span class="who">For programmes where decisions reverse</span>
+        <h3>Design Authority</h3>
+        <p>A standing architectural authority in the room &mdash; decisions taken on the record, with the standing to hold them through delivery.</p>
+        <span class="price">from A$4,500/month &middot; 3 days</span>
+      </div>
+      <div class="offer">
+        <span class="who">For amber and red programmes</span>
+        <h3>Programme Assurance</h3>
+        <p>An independent view of an at-risk programme: architecture, delivery evidence and the decisions needed to recover, reported to the board.</p>
+        <span class="price">Fixed price on scope &middot; 4&ndash;8 weeks</span>
+      </div>
+    </div>
+    <div class="offer-more">
+      <div><span>Target-state architecture &amp; roadmap</span><span>4&ndash;6 weeks</span></div>
+      <div><span>AI governance &amp; architecture</span><span>2&ndash;4 weeks</span></div>
+      <div><span>Interim / fractional enterprise architect</span><span>min. 2 days/week</span></div>
+    </div>
+    <p class="indep">Independent practice &mdash; no vendor affiliations, no reseller commissions, no referral fees.</p>
   </div>
 </section>
 
@@ -271,8 +320,8 @@ footer{background:var(--ink);border-top:3px solid var(--gilt)}
       <div class="tcard">
         <span class="sector">Technology services &middot; Cloud &amp; operations</span>
         <h3>Voice migration &amp; FinOps</h3>
-        <p>Led the migration of more than 1,300 users to Microsoft Teams Voice with zero service disruption. Applied FinOps practice and Azure Monitor optimisation to reduce operational monitoring costs by more than 25%.</p>
-        <span class="metric">1,300+ users &middot; zero disruption &middot; 25%+ cost cut</span>
+        <p>Led the migration of more than 1,300 numbers to Microsoft Teams Voice with zero service disruption. Applied FinOps practice and Azure Monitor optimisation to reduce operational monitoring costs by more than 25%.</p>
+        <span class="metric">1,300+ numbers &middot; zero disruption &middot; 25%+ cost cut</span>
       </div>
       <div class="tcard">
         <span class="sector">Security software &middot; Four continents</span>
@@ -287,55 +336,62 @@ footer{background:var(--ink);border-top:3px solid var(--gilt)}
 <section id="work">
   <div class="wrap">
     <div class="sec-head">
-      <p class="label">Thought leadership</p>
-      <h2>The method, written down.</h2>
-      <p>Practice published and open to inspect &mdash; the framework we engage from and the practitioner method built on it. Few architects bring a body of work this deep to an engagement.</p>
+      <p class="label">The writing</p>
+      <h2>Everything I&rsquo;ve written is free to read.</h2>
+      <p>Three books, six essay series, Signal, Field Notes and working papers &mdash; 207 pieces on architecture as a decision system, and the leadership it asks of the people who hold it. No paywall, no signup, no email gate.</p>
     </div>
     <div class="grid">
-      <a class="card" href="https://framework.ordoanimi.com/">
-        <small>Knowledge base</small>
-        <h3>OrdoAnimi Framework</h3>
-        <p>The public knowledge base &mdash; decision-first architecture, the research behind it, and the publications that develop the argument.</p>
-        <span class="go">framework.ordoanimi.com &#8594;</span>
+      <a class="card" href="/writing#books">
+        <small>Books &middot; three</small>
+        <h3>Where Architecture Truly Creates Value</h3>
+        <p>Fifty chapters on the decision as the unit of architecture. Being revised for first release from March 2027.</p>
+        <span class="go">Read the draft &#8594;</span>
       </a>
-      <a class="card" href="https://architecture.ordoanimi.com/">
-        <small>Practitioner method</small>
-        <h3>OrdoAnimi Architecture</h3>
-        <p>The solution-architecture practitioner framework. Six modules. Two pillars. One loop.</p>
-        <span class="go">architecture.ordoanimi.com &#8594;</span>
+      <a class="card" href="/writing#series">
+        <small>Thought Series &middot; 31 essays</small>
+        <h3>Six essay series</h3>
+        <p>Foundations through to the implementation arc &mdash; one argument developed across six series.</p>
+        <span class="go">Read the essays &#8594;</span>
       </a>
-      <a class="card" href="https://framework.ordoanimi.com/publications">
-        <small>Books &middot; Essays &middot; Field notes</small>
-        <h3>Publications</h3>
-        <p>Three books, the Thought Series, Signal and Field Notes &mdash; the long-form argument and the field notes written while building it.</p>
-        <span class="go">framework.ordoanimi.com/publications &#8594;</span>
+      <a class="card" href="/writing#signal">
+        <small>Signal &middot; 19 posts</small>
+        <h3>Signal</h3>
+        <p>What the Friday table taught me about decisions that never get made.</p>
+        <span class="go">Read Signal &#8594;</span>
+      </a>
+      <a class="card" href="/writing">
+        <small>Full index &middot; 207 pieces</small>
+        <h3>Every chapter, essay and note</h3>
+        <p>The complete index, listed by book, series, post and paper.</p>
+        <span class="go">Open the index &#8594;</span>
       </a>
     </div>
+    <p class="indep">The argument is also published as a framework: <a href="https://framework.ordoanimi.com/">framework.ordoanimi.com</a> &middot; <a href="https://architecture.ordoanimi.com/">architecture.ordoanimi.com</a></p>
   </div>
 </section>
 
 <section id="books" class="about">
   <div class="books-in wrap">
     <div class="sec-head">
-      <p class="label">Forthcoming</p>
-      <h2>Three books on the discipline.</h2>
-      <p>The argument, the field guide, and the leadership &mdash; by P A Myint. Publishing on Amazon, Q4 2026, and free to read in full now.</p>
+      <p class="label">In development</p>
+      <h2>Three books, written in public.</h2>
+      <p>Free to read in full while they are being revised. Series 01&ndash;06 release between January and March 2027; the first book follows from March 2027. No pre-orders and no retail listing before then.</p>
     </div>
     <div class="book-list">
       <div class="book">
         <h3>Where Architecture Truly Creates Value</h3>
         <p>The complete case for decision-first architecture &mdash; why the unit of architecture is the decision, and what that changes.</p>
-        <p><a href="https://framework.ordoanimi.com/publications/book/">Read the book &rarr;</a></p>
+        <p><a href="https://framework.ordoanimi.com/publications/book/">Read the draft &rarr;</a></p>
       </div>
       <div class="book">
         <h3>Reading the Map</h3>
         <p>A beginner&rsquo;s guide to enterprise architecture &mdash; the on-ramp for practitioners and leaders entering the discipline.</p>
-        <p><a href="https://framework.ordoanimi.com/publications/reading-the-map/">Read the book &rarr;</a></p>
+        <p><a href="https://framework.ordoanimi.com/publications/reading-the-map/">Read the draft &rarr;</a></p>
       </div>
       <div class="book">
         <h3>Holding the Line</h3>
         <p>On leadership &mdash; the conviction to create clarity, extend trust, own the decision, protect people, and prepare others to lead without you.</p>
-        <p><a href="https://framework.ordoanimi.com/publications/holding-the-line/">Read the book &rarr;</a></p>
+        <p><a href="https://framework.ordoanimi.com/publications/holding-the-line/">Read the draft &rarr;</a></p>
       </div>
     </div>
   </div>
@@ -358,9 +414,9 @@ footer{background:var(--ink);border-top:3px solid var(--gilt)}
   <div class="foot">
     <span class="mark">OrdoAnimi</span>
     <nav class="foot-links" aria-label="Links">
-      <a href="https://myint.ordoanimi.com/resume">Résumé</a>
+      <a href="/writing">Writing</a>
+      <a href="https://myint.ordoanimi.com/resume">R&eacute;sum&eacute;</a>
       <a href="https://framework.ordoanimi.com/">Framework</a>
-      <a href="https://framework.ordoanimi.com/publications">Publications</a>
       <a href="https://architecture.ordoanimi.com/">Architecture</a>
       <a href="https://www.linkedin.com/in/pmyint" target="_blank" rel="noopener">LinkedIn</a>
     </nav>
