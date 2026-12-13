@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OrdoAnimi &mdash; Enterprise Architecture &amp; Technology Strategy</title>
-<meta name="description" content="OrdoAnimi is an independent enterprise architecture and technology strategy practice — decision rights, design authority and programme assurance for CIOs and executive leadership. Brisbane &amp; global.">
+<title>OrdoAnimi — Transformation &amp; Enterprise Architecture</title>
+<meta name="description" content="OrdoAnimi is Phil Myint's independent practice — decision rights, design authority and programme assurance for CIOs and executive leadership. Brisbane and remote.">
 <link rel="canonical" href="https://www.ordoanimi.com/">
-<meta property="og:title" content="OrdoAnimi — Enterprise Architecture &amp; Technology Strategy">
-<meta property="og:description" content="Clarity. Governance. Execution. An independent enterprise architecture and technology strategy practice — Brisbane &amp; global.">
+<meta property="og:title" content="OrdoAnimi — Transformation &amp; Enterprise Architecture">
+<meta property="og:description" content="Decision rights, design authority and programme assurance. An independent practice led by Phil Myint, Brisbane and remote.">
 <meta property="og:url" content="https://www.ordoanimi.com/">
 <meta property="og:image" content="https://www.ordoanimi.com/og-card.png">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="OrdoAnimi &mdash; Enterprise Architecture &amp; Technology Strategy">
-<meta name="twitter:description" content="Clarity. Governance. Execution. An independent enterprise architecture and technology strategy practice &mdash; Brisbane &amp; global.">
+<meta name="twitter:title" content="OrdoAnimi — Transformation &amp; Enterprise Architecture">
+<meta name="twitter:description" content="Decision rights, design authority and programme assurance. An independent practice led by Phil Myint, Brisbane and remote.">
 <meta name="twitter:image" content="https://www.ordoanimi.com/og-card.png">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<link rel="stylesheet" href="/oa-tokens.css">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap">
+<link rel="stylesheet" href="/oa-tokens.css">
+<link rel="stylesheet" href="/oa.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -28,405 +29,372 @@
   "name": "OrdoAnimi",
   "url": "https://www.ordoanimi.com/",
   "image": "https://www.ordoanimi.com/og-card.png",
-  "description": "Independent enterprise architecture and technology strategy practice — architectural clarity, governance and executable outcomes for CIOs, CTOs and executive leadership.",
+  "description": "Independent transformation and enterprise architecture practice — decision rights, design authority and programme assurance for CIOs and executive leadership.",
   "areaServed": ["Brisbane", "Australia", "Global"],
   "email": "informatio@ordoanimi.com",
   "founder": {
     "@type": "Person",
     "name": "Phil Myint",
+    "jobTitle": "Transformation & Enterprise Architect",
     "url": "https://myint.ordoanimi.com/",
     "sameAs": ["https://www.linkedin.com/in/pmyint"]
-  }
+  },
+  "makesOffer": [
+    { "@type": "Offer", "name": "Architecture Diagnostic", "price": "12000", "priceCurrency": "AUD" },
+    { "@type": "Offer", "name": "Design Authority", "priceCurrency": "AUD" },
+    { "@type": "Offer", "name": "Programme Assurance", "priceCurrency": "AUD" }
+  ]
 }
 </script>
-<style>
-:root{
-  --ink:var(--oa-ink);           --ink-rgb:11,14,17;
-  --paper:var(--oa-card);         --paper-rgb:250,247,239;
-  --page:var(--oa-page);
-  --surface-2:var(--oa-sunken);     --surface-2-rgb:235,228,210;
-  --border:var(--oa-border);
-  --border-strong:var(--oa-border-strong);
-  --body:var(--oa-body);
-  --muted:var(--oa-muted);
-
-  /* theme color: canonical brand gold + its two intentional tints */
-  --theme-color:var(--oa-gold);  /* solid backgrounds, borders, focus rings */
-  --gilt:var(--theme-color);
-  --gilt-rgb:184,146,78;
-  --gilt-deep:var(--oa-gold-deep);     /* default link/text-accent tint — darkened from #96753a to clear WCAG AA 4.5:1 on page/paper */
-  --gilt-light:var(--oa-gold-light);    /* hover/emphasis tint */
-
-  /* non-theme, intentional semantic color - kept distinct from gold */
-  --status-live:#5fbf7a;
-  --status-live-rgb:95,191,122;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--page);color:var(--body);font-family:'DM Sans',system-ui,sans-serif;font-size:16px;line-height:1.65}
-a{color:var(--gilt-deep);text-decoration:none}
-a:link,a:visited{color:var(--gilt-deep)}
-a:hover{color:var(--gilt-light);text-decoration:underline}
-a:active{color:var(--theme-color)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--theme-color);outline-offset:3px}
-.label{font-family:'DM Mono',monospace;font-size:0.75rem;letter-spacing:0.16em;color:var(--gilt-deep);text-transform:none}
-
-/* nav */
-.nav{position:sticky;top:0;z-index:50;background:rgba(var(--ink-rgb),0.96);backdrop-filter:blur(10px);border-bottom:1px solid rgba(var(--paper-rgb),0.12)}
-.nav-in{max-width:1080px;margin:0 auto;padding:0 1.5rem;height:56px;display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
-.nav-brand{font-family:'Playfair Display',Georgia,serif;font-size:1.15rem;letter-spacing:0.04em;color:var(--paper)}
-.nav-links{display:flex;gap:1.4rem;list-style:none;align-items:center}
-.nav-links a:link,.nav-links a:visited{font-size:0.86rem;color:var(--surface-2)}
-.nav-links a:hover,.nav-links a:active{color:var(--gilt-light);text-decoration:none}
-.nav-toggle-input{position:absolute;opacity:0;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
-.nav-toggle{display:none;cursor:pointer;color:var(--paper);font-size:1.5rem;line-height:1;padding:0.3rem 0.1rem;user-select:none}
-.nav-toggle-input:focus-visible ~ .nav-toggle{outline:3px solid var(--theme-color);outline-offset:2px}
-@media(max-width:600px){
-  .nav-toggle{display:block}
-  .nav-links{display:none;position:fixed;top:56px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--ink);border-bottom:1px solid rgba(var(--paper-rgb),0.12);padding:0.5rem 1.5rem 1rem;z-index:49}
-  .nav-links li{width:100%;padding:0.6rem 0}
-  .nav-toggle-input:checked ~ .nav-links{display:flex}
-}
-
-/* hero */
-header{background:var(--ink);color:var(--paper);border-bottom:3px solid var(--gilt);position:relative;overflow:hidden}
-.brand-watermark{position:absolute;right:-4%;top:50%;transform:translateY(-50%);width:38%;max-width:460px;opacity:0.05;pointer-events:none;z-index:0}
-.hero{max-width:1080px;margin:0 auto;padding:6rem 1.5rem 5rem;position:relative;z-index:1}
-.hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:0.01em;line-height:1.03;color:var(--paper);margin-bottom:1.5rem;max-width:900px}
-.hero .lead{max-width:640px;font-size:1.15rem;color:var(--surface-2);line-height:1.7}
-.hero .ctas{display:flex;gap:0.8rem;flex-wrap:wrap;margin-top:2.2rem}
-.btn{display:inline-block;padding:0.8rem 1.4rem;border-radius:6px;font-weight:600;font-size:0.95rem;text-decoration:none;transition:background .18s,border-color .18s,color .18s}
-.btn.gold{background:var(--gilt);color:var(--ink)}
-.btn.gold:hover{background:var(--gilt-light);text-decoration:none}
-.btn.ghost{border:1px solid rgba(var(--paper-rgb),0.35);color:var(--paper)}
-.btn.ghost:hover{border-color:var(--gilt-light);color:var(--gilt-light);text-decoration:none}
-
-/* sections */
-section{scroll-margin-top:70px}
-.wrap{max-width:1080px;margin:0 auto;padding:4.5rem 1.5rem}
-.sec-head{max-width:680px;margin-bottom:2.2rem}
-.sec-head h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.7rem,3.6vw,2.5rem);letter-spacing:0.01em;color:var(--ink);line-height:1.1;margin:0.7rem 0 0.9rem}
-.sec-head p{font-size:1.05rem;color:var(--body)}
-
-/* property cards */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
-.card{background:var(--paper);border:1px solid var(--border);border-radius:8px;padding:1.7rem 1.5rem;display:flex;flex-direction:column;gap:0.55rem;min-height:190px;box-shadow:0 2px 8px rgba(var(--ink-rgb),0.05);transition:border-color .18s,transform .18s,box-shadow .18s}
-.card:hover{border-color:var(--gilt);transform:translateY(-2px);box-shadow:0 8px 24px rgba(var(--ink-rgb),0.10);text-decoration:none}
-.card small{font-family:'DM Mono',monospace;font-size:0.72rem;letter-spacing:0.12em;color:var(--gilt-deep)}
-.card h3{font-family:'Playfair Display',Georgia,serif;font-size:1.2rem;letter-spacing:0.02em;color:var(--ink);line-height:1.2}
-.card p{font-size:0.93rem;color:var(--muted);line-height:1.6}
-.card .go{margin-top:auto;font-family:'DM Mono',monospace;font-size:0.76rem;color:var(--gilt-deep)}
-
-/* who I am */
-.about{background:var(--surface-2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
-
-/* books */
-.books-in{max-width:1080px;margin:0 auto;padding:4.5rem 1.5rem}
-.book-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem;margin-top:2rem;counter-reset:book}
-.book{background:var(--paper);border:1px solid var(--border);border-left:4px solid var(--gilt);border-radius:0 8px 8px 0;padding:1.6rem 1.5rem;position:relative}
-.book::before{counter-increment:book;content:counter(book,upper-roman);font-family:'DM Mono',monospace;font-size:0.72rem;letter-spacing:0.1em;color:var(--gilt-deep)}
-.book h3{font-family:'Playfair Display',Georgia,serif;font-size:1.15rem;color:var(--ink);line-height:1.25;margin:0.5rem 0 0.6rem}
-.book p{font-size:0.95rem;color:var(--muted);line-height:1.6}
-
-/* contact */
-.contact{background:var(--ink);color:var(--paper)}
-.contact-in{max-width:1080px;margin:0 auto;padding:4rem 1.5rem;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
-.contact h2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.6rem,3.2vw,2.2rem);color:var(--paper)}
-.contact p{color:var(--surface-2);font-size:1rem;margin-top:0.5rem;max-width:460px}
-.contact .btn.gold{white-space:nowrap}
-
-/* footer */
-footer{background:var(--ink);border-top:3px solid var(--gilt)}
-.foot{max-width:1080px;margin:0 auto;padding:2.2rem 1.5rem 1.8rem;display:flex;flex-direction:column;gap:1rem;font-size:0.82rem;color:rgba(var(--paper-rgb),0.55)}
-.foot .mark{font-family:'Playfair Display',Georgia,serif;font-size:1.05rem;color:var(--paper)}
-.foot-links{display:flex;gap:1.4rem;flex-wrap:wrap}
-.foot-links a:link,.foot-links a:visited{font-family:'DM Mono',monospace;font-size:0.8rem;letter-spacing:0.06em;color:var(--gilt-light);text-decoration:none}
-.foot-links a:hover,.foot-links a:active{color:var(--paper)}
-
-@media(prefers-reduced-motion:reduce){.card,.card:hover{transition:none;transform:none}html{scroll-behavior:auto}}
-
-/* brand banner cover */
-.cover{position:relative;background:var(--ink);overflow:hidden;border-bottom:1px solid rgba(var(--gilt-rgb),0.22)}
-.cover::before{content:'';position:absolute;inset:0;background:url('/assets/banner-building.jpg') right center/cover no-repeat;opacity:0.55;-webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 48%,#000 100%);mask-image:linear-gradient(90deg,transparent 0,transparent 48%,#000 100%)}
-.cover-in{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:1.9rem 1.5rem;display:flex;align-items:center;gap:1.6rem}
-.cover-mark{height:92px;width:auto;flex-shrink:0}
-.cover-rule{width:1px;align-self:stretch;background:rgba(var(--gilt-rgb),0.5);flex-shrink:0}
-.cover-text{display:flex;flex-direction:column;gap:0.3rem}
-.cover-word{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.5rem,3.4vw,2.4rem);letter-spacing:0.24em;color:var(--paper);line-height:1}
-.cover-desc{font-family:'DM Mono',monospace;font-size:clamp(0.56rem,0.95vw,0.72rem);letter-spacing:0.13em;color:var(--theme-color)}
-.cover-tag2{font-family:'Playfair Display',Georgia,serif;font-size:clamp(0.9rem,1.9vw,1.3rem);letter-spacing:0.13em;color:var(--paper);margin-top:0.15rem}
-.cover-place{font-family:'DM Mono',monospace;font-size:clamp(0.58rem,0.95vw,0.7rem);letter-spacing:0.2em;color:var(--gilt-light);margin-top:0.1rem}
-@media(max-width:600px){.cover-mark{height:60px}.cover-in{gap:1rem;padding:1.4rem 1.25rem}.cover-desc{display:none}}
-/* availability chip + hero role */
-.avail{display:inline-flex;align-items:center;gap:0.5rem;font-family:'DM Mono',monospace;font-size:0.78rem;letter-spacing:0.05em;color:var(--gilt-light);border:1px solid rgba(var(--gilt-rgb),0.55);border-radius:999px;padding:0.4rem 0.9rem;margin-bottom:1.4rem}
-.avail .dot{width:7px;height:7px;border-radius:50%;background:var(--status-live);box-shadow:0 0 0 3px rgba(var(--status-live-rgb),0.25)}
-.hero-role{font-family:'DM Mono',monospace;font-size:0.8rem;letter-spacing:0.08em;color:var(--gilt-light);margin-top:1.3rem}
-.principal{margin-top:1.8rem;font-family:'DM Mono',monospace;font-size:0.78rem;color:rgba(var(--surface-2-rgb),0.65)}
-.principal strong{color:var(--paper);font-weight:600}
-.principal a:link,.principal a:visited{color:var(--gilt-light)}
-.principal a:hover,.principal a:active{color:var(--paper)}
-/* stat band */
-.stats{background:var(--ink);border-bottom:1px solid rgba(var(--paper-rgb),0.08)}
-.stats-in{max-width:1080px;margin:0 auto;padding:2.2rem 1.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.5rem}
-.stat b{display:block;font-family:'Playfair Display',serif;font-size:2rem;font-weight:600;color:var(--gilt-light);font-variant-numeric:tabular-nums;line-height:1}
-.stat span{display:block;font-family:'DM Mono',monospace;font-size:0.72rem;letter-spacing:0.06em;color:rgba(var(--surface-2-rgb),0.7);margin-top:0.5rem}
-/* delivery record */
-.track{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem;margin-top:2rem}
-.tcard{background:var(--paper);border:1px solid var(--border);border-left:4px solid var(--gilt);border-radius:0 8px 8px 0;padding:1.7rem 1.6rem;display:flex;flex-direction:column;gap:0.7rem}
-.tcard .sector{font-family:'DM Mono',monospace;font-size:0.72rem;letter-spacing:0.1em;color:var(--gilt-deep)}
-.tcard h3{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:600;color:var(--ink);line-height:1.2}
-.tcard p{font-size:0.94rem;color:var(--muted);line-height:1.6}
-.tcard .metric{margin-top:auto;font-family:'DM Mono',monospace;font-size:0.79rem;color:var(--ink);background:var(--surface-2);border-radius:5px;padding:0.6rem 0.8rem}
-.pledge{font-family:'Playfair Display',serif;font-size:clamp(1.3rem,2.6vw,1.7rem);font-style:italic;font-weight:500;color:var(--ink);line-height:1.4;max-width:720px;border-left:3px solid var(--gilt);padding-left:1.4rem;margin-top:2.2rem}
-.sec-dark{background:var(--ink);color:var(--paper)}
-.sec-dark .sec-head h2{color:var(--paper)}
-.sec-dark .sec-head p{color:var(--surface-2)}
-.sec-dark .label{color:var(--gilt-light)}
-
-/* engagement menu */
-.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem;margin-top:2.2rem}
-.offer{background:var(--paper);border:1px solid var(--border);border-top:3px solid var(--gilt);border-radius:0 0 8px 8px;padding:1.7rem 1.6rem;display:flex;flex-direction:column;gap:0.6rem}
-.offer .who{font-family:'DM Mono',monospace;font-size:0.7rem;letter-spacing:0.1em;color:var(--gilt-deep)}
-.offer h3{font-family:'Playfair Display',serif;font-size:1.18rem;font-weight:600;color:var(--ink);line-height:1.2}
-.offer p{font-size:0.94rem;color:var(--muted);line-height:1.6}
-.offer .price{margin-top:auto;font-family:'DM Mono',monospace;font-size:0.8rem;color:var(--ink);background:var(--surface-2);border-radius:5px;padding:0.55rem 0.75rem}
-.offer-more{margin-top:1.4rem;border-top:1px solid var(--border);padding-top:1rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:0 1.8rem;font-size:0.92rem}
-.offer-more div{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--border);padding:0.45rem 0}
-.offer-more span:last-child{font-family:'DM Mono',monospace;font-size:0.74rem;color:var(--gilt-deep);white-space:nowrap}
-.indep{margin-top:1.6rem;font-family:'DM Mono',monospace;font-size:0.76rem;letter-spacing:0.03em;color:var(--muted)}
-.sec-foot{margin-top:2rem}
-</style>
 </head>
 <body>
 
 <nav class="nav">
   <div class="nav-in">
-    <a class="nav-brand" href="/">OrdoAnimi</a>
+    <a class="brand" href="/">OrdoAnimi<span class="dot" aria-hidden="true"></span></a>
     <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
     <label for="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">&#9776;</label>
     <ul class="nav-links">
-      <li><a href="#delivery">Delivery</a></li>
-      <li><a href="#services">Engage</a></li>
+      <li><a href="/work/">Work</a></li>
+      <li><a href="#engage">Engage</a></li>
       <li><a href="/writing">Writing</a></li>
-      <li><a href="#contact" class="btn gold" style="padding:0.45rem 0.95rem;font-size:0.82rem">Contact</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a class="nav-cta" href="mailto:informatio@ordoanimi.com?subject=Engagement%20enquiry">Start a conversation</a></li>
     </ul>
   </div>
 </nav>
 
-<section class="cover" aria-label="OrdoAnimi">
-  <div class="cover-in">
-    <img class="cover-mark" src="/assets/oa-monogram.png" alt="OrdoAnimi">
-    <div class="cover-rule"></div>
-    <div class="cover-text">
-      <div class="cover-word">ORDOANIMI</div>
-      <div class="cover-desc">ENTERPRISE ARCHITECTURE &middot; AI GOVERNANCE &middot; TECHNOLOGY STRATEGY</div>
-      <div class="cover-tag2">Clarity. Governance. Execution.</div>
-      <div class="cover-place">BRISBANE &middot; GLOBAL</div>
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <span class="avail"><span class="dot" aria-hidden="true"></span>Available from January 2027 &middot; one engagement</span>
+      <h1>Architecture that holds when delivery starts.</h1>
+      <p class="lead">I take architectural decisions through executive governance and into production. Decision rights, design authority and programme assurance &mdash; for CIOs and executive teams whose programmes have stopped moving.</p>
+      <div class="btn-row">
+        <a class="btn btn--gold" href="mailto:informatio@ordoanimi.com?subject=Engagement%20enquiry">Start a conversation</a>
+        <a class="btn btn--ghost" href="/work/">See the work</a>
+      </div>
+      <p class="hero-meta">
+        <span>Phil Myint &middot; Transformation &amp; Enterprise Architect</span>
+        <span>Brisbane &amp; remote</span>
+        <a href="https://myint.ordoanimi.com/">Profile &amp; r&eacute;sum&eacute; &#8594;</a>
+      </p>
     </div>
-  </div>
-</section>
-
-<header>
-  <img class="brand-watermark" src="/oa-mark.png" alt="" aria-hidden="true">
-  <div class="hero">
-    <span class="avail"><span class="dot"></span>Available from January 2027 &middot; one engagement</span>
-    <h1>Architecture that enables execution.</h1>
-    <p class="lead"><strong>OrdoAnimi</strong> is an independent enterprise architecture and technology strategy practice &mdash; partnering directly with CIOs, CTOs and executive leadership to establish architectural clarity across complex technology and transformation. We hold the architectural decisions through executive governance, so technology investment aligns with business strategy, security and long-term operational outcomes.</p>
-    <p class="hero-role">Enterprise Architecture &middot; Technology Strategy &middot; Executive Advisory &middot; Brisbane &amp; Remote</p>
-    <div class="ctas">
-      <a class="btn gold" href="#contact">Discuss an engagement</a>
-      <a class="btn ghost" href="#delivery">See the delivery record</a>
+    <div class="hero-proof" aria-label="Delivery record">
+      <div class="stat"><b>30+</b><span>years in architecture and delivery</span></div>
+      <div class="stat"><b>4M&#8594;25M</b><span>protected users on the platform I architected</span></div>
+      <div class="stat"><b>US$30M</b><span>annual savings from 20 data centres retired</span></div>
+      <div class="stat"><b>1,300+</b><span>numbers migrated with zero disruption</span></div>
     </div>
-    <p class="principal">Led by <strong>Phil Myint</strong> &mdash; Transformation &amp; Enterprise Architect &middot; Design Authority &middot; Architecture Governance &middot; <a href="https://myint.ordoanimi.com/">profile &amp; r&eacute;sum&eacute; &rarr;</a></p>
   </div>
 </header>
 
-<div class="stats">
-  <div class="stats-in">
-    <div class="stat"><b>4M&rarr;25M</b><span>users scaled on one platform</span></div>
-    <div class="stat"><b>1,300+</b><span>numbers ported, zero disruption</span></div>
-    <div class="stat"><b>25%+</b><span>operational cost reduction</span></div>
-    <div class="stat"><b>50+</b><span>sites &middot; 14 data centres</span></div>
-  </div>
-</div>
-
-<section id="engage">
+<section class="band" id="problem">
   <div class="wrap">
-    <div class="sec-head">
-      <p class="label">The problem we solve</p>
-      <h2>Programmes don&rsquo;t fail on technology. They fail on architecture.</h2>
-      <p>Cloud, AI and transformation programmes rarely fail because of the technology. They fail because the architecture cannot support the decisions being made &mdash; ownership fragments, governance lives in documents instead of operating practice, and delivery teams inherit a target no one can actually build. That is where we engage: decision rights defined, governance that operates in practice, business and technology strategy aligned, and an executable target architecture delivery teams can implement.</p>
+    <div class="section">
+      <div class="rail">
+        <span class="step">01</span>
+        <span class="rail-title">The problem</span>
+      </div>
+      <div class="body">
+        <h2>Programmes don&rsquo;t fail on technology. They fail on architecture.</h2>
+        <p class="lead">Cloud, AI and transformation programmes rarely fail because the technology does not work. They fail because nobody owns the decisions &mdash; and the architecture cannot support the decisions being made.</p>
+        <p>Ownership fragments across vendors and delivery teams. Governance lives in documents instead of operating practice. Delivery inherits a target state nobody can build. By the time the red flag is raised, the programme is eighteen months in, two architectures deep, and the executive has lost confidence in all of it.</p>
+        <p>That is the point of engagement. Decision rights defined. Design authority that holds decisions through delivery. Business strategy and technology architecture aligned. A target state the delivery teams can actually implement.</p>
+      </div>
     </div>
-    <p class="pledge">We don&rsquo;t produce architectural presentations. We build architecture that enables execution.</p>
   </div>
 </section>
 
-<section id="services">
+<section class="band band--sunken" id="engage">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="the-head sec-head" style="max-width:66ch">
       <p class="label">Ways to engage</p>
       <h2>Three ways to start.</h2>
-      <p>Fixed scope, fixed price, or a monthly retainer. The diagnostic is the usual entry point &mdash; small enough to approve without procurement, and it produces a decision-ready artefact.</p>
+      <p>Fixed scope, fixed price, or a monthly retainer. The diagnostic is the usual entry point &mdash; small enough to approve without a procurement process, and it produces an artefact an executive can act on.</p>
     </div>
+
     <div class="offers">
       <div class="offer">
-        <span class="who">For a CIO with a drifting programme</span>
-        <h3>Architecture Diagnostic</h3>
-        <p>Two to three weeks to establish what the architecture actually is, where decisions are not being owned, and what has to change first.</p>
-        <span class="price">A$12,000 fixed &middot; 2&ndash;3 weeks</span>
+        <div class="offer-main">
+          <span class="for">For a CIO with a drifting programme</span>
+          <h3>Architecture Diagnostic</h3>
+          <p>Two to three weeks to establish what the architecture actually is, where decisions are not being owned, and what has to change first. You finish with a decision-ready assessment, not a deck.</p>
+        </div>
+        <div class="offer-meta">
+          <span class="price">A$12,000</span>
+          <span class="duration">fixed &middot; 2&ndash;3 weeks</span>
+        </div>
+        <div class="offer-meta">
+          <a class="go" href="mailto:informatio@ordoanimi.com?subject=Architecture%20Diagnostic">Enquire &#8594;</a>
+        </div>
       </div>
+
       <div class="offer">
-        <span class="who">For programmes where decisions reverse</span>
-        <h3>Design Authority</h3>
-        <p>A standing architectural authority in the room &mdash; decisions taken on the record, with the standing to hold them through delivery.</p>
-        <span class="price">from A$4,500/month &middot; 3 days</span>
+        <div class="offer-main">
+          <span class="for">For programmes where decisions reverse</span>
+          <h3>Design Authority</h3>
+          <p>A standing architectural authority in the room. Decisions taken on the record, with the standing to hold them through delivery &mdash; across vendors, delivery partners and internal teams.</p>
+        </div>
+        <div class="offer-meta">
+          <span class="price">from A$4,500</span>
+          <span class="duration">per month &middot; 3 days</span>
+        </div>
+        <div class="offer-meta">
+          <a class="go" href="mailto:informatio@ordoanimi.com?subject=Design%20Authority">Enquire &#8594;</a>
+        </div>
       </div>
+
       <div class="offer">
-        <span class="who">For amber and red programmes</span>
-        <h3>Programme Assurance</h3>
-        <p>An independent view of an at-risk programme: architecture, delivery evidence and the decisions needed to recover, reported to the board.</p>
-        <span class="price">Fixed price on scope &middot; 4&ndash;8 weeks</span>
+        <div class="offer-main">
+          <span class="for">For amber and red programmes</span>
+          <h3>Programme Assurance</h3>
+          <p>An independent view of an at-risk programme: architecture, delivery evidence, and the decisions needed to recover &mdash; reported in language the board can act on.</p>
+        </div>
+        <div class="offer-meta">
+          <span class="price">Fixed price</span>
+          <span class="duration">on scope &middot; 4&ndash;8 weeks</span>
+        </div>
+        <div class="offer-meta">
+          <a class="go" href="mailto:informatio@ordoanimi.com?subject=Programme%20Assurance">Enquire &#8594;</a>
+        </div>
       </div>
     </div>
+
     <div class="offer-more">
       <div><span>Target-state architecture &amp; roadmap</span><span>4&ndash;6 weeks</span></div>
       <div><span>AI governance &amp; architecture</span><span>2&ndash;4 weeks</span></div>
       <div><span>Interim / fractional enterprise architect</span><span>min. 2 days/week</span></div>
     </div>
-    <p class="indep">Independent practice &mdash; no vendor affiliations, no reseller commissions, no referral fees.</p>
+
+    <p class="indep">Independent practice &mdash; no vendor affiliations, no reseller commissions, no referral fees. Rates for interim engagements are quoted per engagement, not published.</p>
   </div>
 </section>
 
-<section id="delivery" class="sec-dark">
+<section class="band band--dark" id="work">
   <div class="wrap">
-    <div class="sec-head">
-      <p class="label">Delivery track record</p>
-      <h2>Shipped outcomes, not slideware.</h2>
-      <p>Engagements where architecture had to survive contact with production &mdash; regulated environments, national scale, live cutovers.</p>
-    </div>
-    <div class="track">
-      <div class="tcard">
-        <span class="sector">Public sector &middot; Queensland Government</span>
-        <h3>Enterprise architecture governance</h3>
-        <p>EA governance across major infrastructure and digital transformation programmes. Defined target-state architectures, technology roadmaps and solution standards, and took the architectural decisions through executive forums so investment aligned with enterprise, security and operational requirements.</p>
-        <span class="metric">Target-state architecture &middot; roadmaps &middot; standards</span>
+    <div class="section">
+      <div class="rail">
+        <span class="step">02</span>
+        <span class="rail-title">Selected work</span>
       </div>
-      <div class="tcard">
-        <span class="sector">Education &middot; Cybersecurity &amp; network</span>
-        <h3>Statewide security uplift &amp; SD-WAN</h3>
-        <p>Led the architecture for a statewide cybersecurity uplift and SD-WAN transformation. Aligned enterprise security to ISO 27001, Essential Eight and SABSA while governing the rollout of security platforms across hundreds of education sites.</p>
-        <span class="metric">ISO 27001 &middot; Essential Eight &middot; SABSA</span>
-      </div>
-      <div class="tcard">
-        <span class="sector">Technology services &middot; Cloud &amp; operations</span>
-        <h3>Voice migration &amp; FinOps</h3>
-        <p>Led the migration of more than 1,300 numbers to Microsoft Teams Voice with zero service disruption. Applied FinOps practice and Azure Monitor optimisation to reduce operational monitoring costs by more than 25%.</p>
-        <span class="metric">1,300+ numbers &middot; zero disruption &middot; 25%+ cost cut</span>
-      </div>
-      <div class="tcard">
-        <span class="sector">Security software &middot; Four continents</span>
-        <h3>Architecture at hyperscale</h3>
-        <p>Architected and standardised EA and deployment patterns across 50+ sites and 14 data centres &mdash; enabling a web security platform to scale from 4 million to 25 million protected users.</p>
-        <span class="metric">50+ sites &middot; 14 data centres &middot; 4M&rarr;25M users</span>
+      <div class="body">
+        <h2>Shipped outcomes, not slideware.</h2>
+        <p class="lead" style="margin-bottom:2rem">Programmes where the architecture had to survive contact with production &mdash; regulated environments, national scale, live cutovers, and engineering teams who would find out immediately if it did not work.</p>
+
+        <div class="worklist">
+          <a class="workitem" href="/work/transport-main-roads">
+            <span class="yr">2025</span>
+            <div>
+              <span class="client">Queensland Department of Transport and Main Roads</span>
+              <h3>Three legacy streams onto one platform</h3>
+              <p>Program-level chief architect for Lotus Notes decommissioning, plus security incident response on a public vehicle-registration service.</p>
+            </div>
+            <span class="metric">3 streams consolidated<br>Azure / Power Platform<br>AO8 &middot; Design Authority</span>
+          </a>
+
+          <a class="workitem" href="/work/education">
+            <span class="yr">2023</span>
+            <div>
+              <span class="client">Queensland Department of Education</span>
+              <h3>Statewide filtering across 1,258 schools</h3>
+              <p>Solution architect on the SME evaluation panel for a statewide web content filtering procurement, and architecture for the wider cybersecurity and network uplift.</p>
+            </div>
+            <span class="metric">~600,000 students<br>4 pilots cut to 2<br>QGEA &middot; ISM &middot; Essential Eight</span>
+          </a>
+
+          <a class="workitem" href="/work/amart">
+            <span class="yr">2022</span>
+            <div>
+              <span class="client">Amart Furniture</span>
+              <h3>Enterprise architecture for a 65-store retailer</h3>
+              <p>ERP and supply-chain architecture, and the EA foundations &mdash; principles, reference architectures, standards and decision records &mdash; that a growing national retailer had never had.</p>
+            </div>
+            <span class="metric">65+ stores<br>ERP &amp; supply chain<br>EA foundations</span>
+          </a>
+
+          <a class="workitem" href="/work/blue-coat">
+            <span class="yr">2016&ndash;19</span>
+            <div>
+              <span class="client">Blue Coat Systems / Symantec</span>
+              <h3>Global design authority at hyperscale</h3>
+              <p>Held global Design Authority for cloud transformation and infrastructure consolidation across 50+ sites and 14 data centres on four continents.</p>
+            </div>
+            <span class="metric">4M&#8594;25M protected users<br>20 data centres retired<br>US$30M+ p.a. savings</span>
+          </a>
+
+          <a class="workitem" href="/work/planet6">
+            <span class="yr">2020&ndash;22</span>
+            <div>
+              <span class="client">Planet6 &middot; six-campus TAFE</span>
+              <h3>Voice, identity and a 25% cost cut</h3>
+              <p>Teams Voice, network architecture and AD-to-Entra ID migration for a six-campus institution; Azure Monitor rationalisation across a managed services estate.</p>
+            </div>
+            <span class="metric">1,300+ numbers<br>zero disruption<br>25%+ monitoring cost</span>
+          </a>
+        </div>
+
+        <div class="btn-row">
+          <a class="btn btn--gold" href="/work/">All case studies</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="work">
+<section class="band" id="how">
   <div class="wrap">
-    <div class="sec-head">
-      <p class="label">The writing</p>
-      <h2>Everything I&rsquo;ve written is free to read.</h2>
-      <p>Three books, six essay series, Signal, Field Notes and working papers &mdash; 207 pieces on architecture as a decision system, and the leadership it asks of the people who hold it. No paywall, no signup, no email gate.</p>
+    <div class="section">
+      <div class="rail">
+        <span class="step">03</span>
+        <span class="rail-title">How it runs</span>
+      </div>
+      <div class="body">
+        <h2>Three weeks to a decision. Then the standing to hold it.</h2>
+        <p class="lead" style="margin-bottom:.4rem">No discovery phase that never ends, and no architecture that exists only in a document library. The work is sequenced so an executive can act at each boundary.</p>
+        <div class="steps">
+          <div class="step">
+            <span class="n">01 / Diagnose</span>
+            <h3>Find the real constraint</h3>
+            <p>What the architecture is, what decisions are not being owned, and which single change unlocks the rest. Evidence from the programme, not interviews alone.</p>
+          </div>
+          <div class="step">
+            <span class="n">02 / Decide</span>
+            <h3>Put the decision on the record</h3>
+            <p>Options, trade-offs, cost and consequence, taken through the governance forum that can bind the organisation &mdash; and written down so it survives the people who made it.</p>
+          </div>
+          <div class="step">
+            <span class="n">03 / Hold</span>
+            <h3>Keep it true through delivery</h3>
+            <p>Design authority in the room where change is decided. Exceptions assessed, not waved through. The architecture stays the one being built.</p>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="grid">
-      <a class="card" href="/writing#books">
-        <small>Books &middot; three</small>
-        <h3>Where Architecture Truly Creates Value</h3>
-        <p>Fifty chapters on the decision as the unit of architecture. Being revised for first release from March 2027.</p>
-        <span class="go">Read the draft &#8594;</span>
-      </a>
-      <a class="card" href="/writing#series">
-        <small>Thought Series &middot; 31 essays</small>
-        <h3>Six essay series</h3>
-        <p>Foundations through to the implementation arc &mdash; one argument developed across six series.</p>
-        <span class="go">Read the essays &#8594;</span>
-      </a>
-      <a class="card" href="/writing#signal">
-        <small>Signal &middot; 19 posts</small>
-        <h3>Signal</h3>
-        <p>What the Friday table taught me about decisions that never get made.</p>
-        <span class="go">Read Signal &#8594;</span>
-      </a>
-      <a class="card" href="/writing">
-        <small>Full index &middot; 207 pieces</small>
-        <h3>Every chapter, essay and note</h3>
-        <p>The complete index, listed by book, series, post and paper.</p>
-        <span class="go">Open the index &#8594;</span>
-      </a>
-    </div>
-    <p class="indep">The argument is also published as a framework: <a href="https://framework.ordoanimi.com/">framework.ordoanimi.com</a> &middot; <a href="https://architecture.ordoanimi.com/">architecture.ordoanimi.com</a></p>
   </div>
 </section>
 
-<section id="books" class="about">
-  <div class="books-in wrap">
-    <div class="sec-head">
-      <p class="label">In development</p>
-      <h2>Three books, written in public.</h2>
-      <p>Free to read in full while they are being revised. Series 01&ndash;06 release between January and March 2027; the first book follows from March 2027. No pre-orders and no retail listing before then.</p>
+<section class="band band--sunken" id="writing">
+  <div class="wrap">
+    <div class="section">
+      <div class="rail">
+        <span class="step">04</span>
+        <span class="rail-title">The writing</span>
+      </div>
+      <div class="body">
+        <h2>Everything I&rsquo;ve written is free to read.</h2>
+        <p class="lead" style="margin-bottom:.5rem">Three books, six essay series, Signal, Field Notes and working papers &mdash; 207 pieces on architecture as a decision system, and the leadership it asks of the people who hold it. No paywall, no signup, no email gate.</p>
+        <div class="tiles">
+          <a class="tile" href="/writing#books">
+            <span class="k">Books &middot; three</span>
+            <h3 class="book-title">Where Architecture Truly Creates Value</h3>
+            <p>Fifty chapters on the decision as the unit of architecture. In revision for first release from March 2027.</p>
+            <span class="go">Read the draft &#8594;</span>
+          </a>
+          <a class="tile" href="/writing#series">
+            <span class="k">Thought Series &middot; 31 essays</span>
+            <h3>Six essay series</h3>
+            <p>Foundations through to the implementation arc &mdash; one argument developed across six series, January to March 2027.</p>
+            <span class="go">Read the essays &#8594;</span>
+          </a>
+          <a class="tile" href="/writing#signal">
+            <span class="k">Signal &middot; 19 posts</span>
+            <h3>Signal</h3>
+            <p>What the Friday table taught me about decisions that never get made.</p>
+            <span class="go">Read Signal &#8594;</span>
+          </a>
+          <a class="tile" href="/writing">
+            <span class="k">Full index &middot; 207 pieces</span>
+            <h3>Every chapter, essay and note</h3>
+            <p>The complete index, listed by book, series, post and paper.</p>
+            <span class="go">Open the index &#8594;</span>
+          </a>
+        </div>
+        <p class="indep">Also published as a framework: <a href="https://framework.ordoanimi.com/">framework.ordoanimi.com</a> &middot; <a href="https://architecture.ordoanimi.com/">architecture.ordoanimi.com</a></p>
+      </div>
     </div>
-    <div class="book-list">
-      <div class="book">
-        <h3>Where Architecture Truly Creates Value</h3>
-        <p>The complete case for decision-first architecture &mdash; why the unit of architecture is the decision, and what that changes.</p>
-        <p><a href="https://framework.ordoanimi.com/publications/book/">Read the draft &rarr;</a></p>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap">
+    <div class="section">
+      <div class="rail">
+        <span class="step">05</span>
+        <span class="rail-title">The practice</span>
       </div>
-      <div class="book">
-        <h3>Reading the Map</h3>
-        <p>A beginner&rsquo;s guide to enterprise architecture &mdash; the on-ramp for practitioners and leaders entering the discipline.</p>
-        <p><a href="https://framework.ordoanimi.com/publications/reading-the-map/">Read the draft &rarr;</a></p>
-      </div>
-      <div class="book">
-        <h3>Holding the Line</h3>
-        <p>On leadership &mdash; the conviction to create clarity, extend trust, own the decision, protect people, and prepare others to lead without you.</p>
-        <p><a href="https://framework.ordoanimi.com/publications/holding-the-line/">Read the draft &rarr;</a></p>
+      <div class="body">
+        <h2>One architect, accountable end to end.</h2>
+        <p class="lead">OrdoAnimi is Phil Myint&rsquo;s independent practice. Not a firm with a bench, and not a body shop: the architect who scopes the work is the architect who does it, and the one who answers for it.</p>
+        <div class="split mt-2">
+          <div>
+            <h3>Thirty years, three continents</h3>
+            <p>Global design authority at a NASDAQ-listed security vendor. Senior architect and de facto design authority inside Queensland Government. Lead consulting architect in a Microsoft practice. Enterprise architecture for a national retailer, and a statewide education department. Before that, banking and trading systems in the City of London, and mission-critical government platforms in New Zealand.</p>
+          </div>
+          <div>
+            <h3>Where the value actually shows up</h3>
+            <p>Programmes that were drifting, and then weren&rsquo;t. Architecture that survived the first difficult release. Decisions that stopped being remade every quarter. Cost that came out of the run line without taking capability with it. And executives who could explain their own technology estate without asking someone else first.</p>
+          </div>
+        </div>
+        <p class="mt-2">Credentials: TOGAF 9.2 &middot; Certified Business Architect &middot; Azure Solutions Architect Expert &middot; ISO 27001 Information Security Associate &middot; SABSA &middot; PRINCE2 &middot; ITIL. <a href="https://myint.ordoanimi.com/resume">Full r&eacute;sum&eacute; &#8594;</a></p>
+        <p class="indep">Independent of every vendor. No affiliations, no reseller margins, no referral fees &mdash; the only interest in the recommendation is whether it works.</p>
       </div>
     </div>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <div class="contact-in">
+  <div class="wrap contact-in" style="padding-left:0;padding-right:0">
     <div>
-      <h2>Discuss an engagement.</h2>
-      <p>Advisory engagements &mdash; Brisbane and remote. If a programme needs architectural clarity before complexity becomes failure, let&rsquo;s talk.</p>
+      <p class="label">Next step</p>
+      <h2 style="margin-top:.8rem">Discuss an engagement.</h2>
+      <p>Tell me what the programme is doing, what it was supposed to do, and where the decision keeps reversing. I&rsquo;ll tell you honestly whether I can help, and what it would cost.</p>
+      <a class="big" href="mailto:informatio@ordoanimi.com?subject=Engagement%20enquiry">informatio@ordoanimi.com</a>
     </div>
-    <div class="ctas" style="display:flex;gap:0.8rem;flex-wrap:wrap">
-      <a class="btn gold" href="mailto:informatio@ordoanimi.com">informatio@ordoanimi.com</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/pmyint" target="_blank" rel="noopener">Connect on LinkedIn</a>
+    <div class="btn-row" style="margin-top:0">
+      <a class="btn btn--ghost" href="https://www.linkedin.com/in/pmyint" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn--ghost" href="https://myint.ordoanimi.com/resume">R&eacute;sum&eacute;</a>
     </div>
   </div>
 </section>
 
-<footer>
-  <div class="foot">
-    <span class="mark">OrdoAnimi</span>
-    <nav class="foot-links" aria-label="Links">
-      <a href="/writing">Writing</a>
-      <a href="https://myint.ordoanimi.com/resume">R&eacute;sum&eacute;</a>
-      <a href="https://framework.ordoanimi.com/">Framework</a>
-      <a href="https://architecture.ordoanimi.com/">Architecture</a>
-      <a href="https://www.linkedin.com/in/pmyint" target="_blank" rel="noopener">LinkedIn</a>
-    </nav>
-    <span>&copy; 2026 OrdoAnimi &middot; Phil Myint &middot; Brisbane, Australia &middot; Clarity. Governance. Execution.</span>
+<footer class="footer">
+  <div class="footer-in">
+    <div>
+      <span class="mark">OrdoAnimi</span>
+      <p>Transformation and enterprise architecture. Independent practice, Brisbane and remote, working across Australia and the Asia-Pacific.</p>
+    </div>
+    <div>
+      <h4>Practice</h4>
+      <ul>
+        <li><a href="/work/">Work</a></li>
+        <li><a href="#engage">Engage</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="https://myint.ordoanimi.com/resume">R&eacute;sum&eacute;</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Elsewhere</h4>
+      <ul>
+        <li><a href="/writing">Writing</a></li>
+        <li><a href="https://framework.ordoanimi.com/">Framework</a></li>
+        <li><a href="https://architecture.ordoanimi.com/">Architecture</a></li>
+        <li><a href="https://www.linkedin.com/in/pmyint" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-base">
+    <span>&copy; 2027 OrdoAnimi &middot; Phil Myint &middot; Brisbane, Australia</span>
+    <span>informatio@ordoanimi.com &middot; ABN registered &middot; GST registered</span>
   </div>
 </footer>
 
 <script>
 document.querySelectorAll('.nav-links a').forEach(function(a){
-  a.addEventListener('click', function(){ document.getElementById('nav-toggle').checked = false; });
+  a.addEventListener('click', function(){
+    var t = document.getElementById('nav-toggle');
+    if (t) { t.checked = false; }
+  });
 });
 </script>
 </body>

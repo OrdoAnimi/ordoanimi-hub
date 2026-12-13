@@ -8,33 +8,43 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=DM+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="/oa-tokens.css">
-<style>
-:root{
-  --ink:var(--oa-ink);
-  --paper:var(--oa-card);         --paper-rgb:250,247,239;
-  --surface-2:var(--oa-sunken);
-  --theme-color:var(--oa-gold);
-  --gilt-light:var(--oa-gold-light);
-}
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--ink);color:var(--paper);font-family:'DM Sans',system-ui,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem}
-.wrap{max-width:480px}
-.code{font-family:'DM Sans',monospace;font-size:0.85rem;letter-spacing:0.14em;color:var(--gilt-light);margin-bottom:1rem}
-h1{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:clamp(1.8rem,5vw,2.6rem);margin-bottom:1rem}
-p{color:var(--surface-2);line-height:1.6;margin-bottom:2rem}
-a.btn{display:inline-block;padding:0.8rem 1.6rem;border-radius:6px;font-weight:600;background:var(--theme-color);color:var(--ink);text-decoration:none}
-a.btn:hover{background:var(--gilt-light)}
-a.btn:focus-visible{outline:3px solid var(--theme-color);outline-offset:3px}
-</style>
+<link rel="stylesheet" href="/oa.css">
 </head>
 <body>
-<div class="wrap">
-  <p class="code">404</p>
-  <h1>This page doesn&rsquo;t exist.</h1>
-  <p>The page you&rsquo;re looking for has moved or never did. Head back to the homepage.</p>
-  <a class="btn" href="/">Return to OrdoAnimi</a>
-</div>
+
+<nav class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/">OrdoAnimi<span class="dot" aria-hidden="true"></span></a>
+    <ul class="nav-links" style="display:flex">
+      <li><a href="/work/">Work</a></li>
+      <li><a href="/writing">Writing</a></li>
+      <li><a class="nav-cta" href="/">Home</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="hero-in">
+    <div>
+      <p class="label" style="color:var(--oa-gold-light)">Error 404</p>
+      <h1 style="margin-top:1rem">This page isn&rsquo;t here.</h1>
+      <p class="lead">The link may be old, or the page may have moved. Everything published is still readable &mdash; the index lists all 207 pieces.</p>
+      <div class="btn-row">
+        <a class="btn btn--gold" href="/">Back to OrdoAnimi</a>
+        <a class="btn btn--ghost" href="/writing">Open the writing index</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<footer class="footer">
+  <div class="footer-base">
+    <span>&copy; 2027 OrdoAnimi &middot; Phil Myint &middot; Brisbane, Australia</span>
+    <span>informatio@ordoanimi.com</span>
+  </div>
+</footer>
+
 </body>
 </html>

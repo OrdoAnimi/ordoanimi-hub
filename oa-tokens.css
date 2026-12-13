@@ -1,9 +1,14 @@
-/* OrdoAnimi design tokens - v1.0 (2026-10-01)
+/* OrdoAnimi design tokens - v2.0 (2026-12-14)
    Canonical source: github.com/OrdoAnimi/framework/design-system/
    Every OrdoAnimi surface loads a copy of this file first and maps its
    local variables onto these. Change values here, then re-copy.
-   Decisions: ink #0b0e11 and gold #b8924e are the brand (spec updated to
-   the as-built surfaces); pages #f2ede0, cards #faf7ef; controls 6px. */
+
+   v2 decisions (2027 refresh):
+   - Palette unchanged. ink #0b0e11, gold #b8924e, page #f2ede0, card #faf7ef.
+   - One grotesk (Instrument Sans) for interface headings and body.
+   - Playfair Display survives only as --oa-font-book, for book titles.
+   - Radius drops to 2px: flat surfaces, 1px rules, no shadows.
+*/
 :root {
   /* Brand */
   --oa-ink: #0b0e11;          /* text, nav, footer, dark sections */
@@ -31,13 +36,19 @@
   --oa-border-strong: #c9bfa6;
 
   /* Type */
-  --oa-font-display: 'Playfair Display', Georgia, serif;
-  --oa-font-body: 'DM Sans', system-ui, sans-serif;
-  --oa-font-mono: 'DM Mono', ui-monospace, monospace;
+  --oa-font-display: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --oa-font-body: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --oa-font-mono: 'DM Mono', ui-monospace, SFMono-Regular, monospace;
+  --oa-font-book: 'Playfair Display', Georgia, serif;
 
   /* Shape */
-  --oa-radius: 6px;           /* buttons and controls, everywhere */
-  --oa-radius-card: 8px;
+  --oa-radius: 3px;           /* buttons and controls, everywhere */
+  --oa-radius-card: 2px;
+
+  /* Metrics */
+  --oa-wrap: 1200px;
+  --oa-gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --oa-nav-height: 64px;
 
   /* Wayfinding strip (product apps) */
   --oa-strip-height: 28px;
