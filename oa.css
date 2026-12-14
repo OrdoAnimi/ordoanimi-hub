@@ -252,3 +252,19 @@ strong{font-weight:600;color:var(--oa-ink)}
   html{scroll-behavior:auto}
   *{transition:none!important;animation:none!important}
 }
+
+/* brand: monogram mark in the nav, and the cover band at the top of the home page */
+.brand-mark{width:21px;height:21px;display:block;flex:0 0 auto;opacity:.95}
+.cover{background:var(--oa-ink);border-bottom:1px solid rgba(var(--oa-gold-rgb),.34);position:relative}
+.cover-in{max-width:var(--oa-wrap);margin:0 auto;padding:1.5rem var(--oa-gutter);display:flex;align-items:center;gap:1.5rem}
+.cover-mark{height:66px;width:auto;flex:0 0 auto;display:block}
+.cover-rule{width:1px;align-self:stretch;background:rgba(var(--oa-gold-rgb),.45);flex:0 0 auto}
+.cover-text{display:flex;flex-direction:column;gap:.42rem;min-width:0}
+.cover-word{font-family:var(--oa-font-book);font-size:clamp(1.3rem,3.1vw,2rem);letter-spacing:.235em;line-height:1;color:var(--oa-card)}
+.cover-desc{font-family:var(--oa-font-mono);font-size:clamp(.55rem,.95vw,.7rem);letter-spacing:.15em;text-transform:uppercase;color:var(--oa-gold-light)}
+@media(max-width:640px){
+  .cover-mark{height:48px}
+  .cover-in{gap:.85rem;padding:1.2rem var(--oa-gutter)}
+  .cover-rule{display:none}
+  .cover-desc{display:none}
+}
