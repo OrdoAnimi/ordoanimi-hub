@@ -6,8 +6,8 @@
 <title>Writing &mdash; OrdoAnimi</title>
 <meta name="description" content="Everything I have written: three books on architecture and leadership, six essay series, Signal, Field Notes and working papers. Free to read in full.">
 <link rel="canonical" href="https://www.ordoanimi.com/writing">
-<meta property="og:title" content="Writing — OrdoAnimi">
-<meta property="og:description" content="Three books, six essay series, Signal and Field Notes — 207 pieces, free to read in full.">
+<meta property="og:title" content="Writing - OrdoAnimi">
+<meta property="og:description" content="Three books, six essay series, Signal and Field Notes - 207 pieces, free to read in full.">
 <meta property="og:url" content="https://www.ordoanimi.com/writing">
 <meta property="og:image" content="https://www.ordoanimi.com/og-card.png">
 <meta property="og:type" content="website">
@@ -19,109 +19,105 @@
 <link rel="stylesheet" href="/oa-tokens.css">
 <link rel="stylesheet" href="/oa.css">
 <style>
-/* /writing/ - editorial reading room. Base type/nav from /oa.css. */
-.w-hero{background:var(--oa-ink);color:var(--oa-card);border-bottom:1px solid rgba(var(--oa-card-rgb),.13)}
-.w-hero-in{max-width:var(--oa-wrap);margin:0 auto;padding:clamp(3.4rem,7vw,6.6rem) var(--oa-gutter) clamp(2.8rem,5vw,4.6rem)}
-.w-hero .eyebrow{color:var(--oa-gold-light);margin-bottom:1.6rem}
-.w-hero h1{color:var(--oa-card);max-width:9ch}
-.w-hero .lead{color:rgba(var(--oa-card-rgb),.72);margin-top:1.6rem;max-width:38ch}
+/* /writing/ - page styles only. Type, nav, footer and colour come from /oa.css. */
 
-/* section scaffolding */
-.w-band{padding:clamp(3.2rem,6vw,5.8rem) 0;border-top:1px solid var(--oa-border)}
-.w-band--tint{background:var(--oa-sunken)}
-.w-section-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,28rem);gap:1.5rem 3rem;align-items:end;margin-bottom:clamp(2rem,4vw,3.2rem);padding-bottom:1.6rem;border-bottom:1px solid var(--oa-border-strong)}
-.w-section-head .label{margin-bottom:.9rem}
-.w-section-head h2{margin:0}
-.w-section-note{font-size:1rem;line-height:1.75;color:var(--oa-muted);max-width:32ch;justify-self:end}
-.w-link{font-family:var(--oa-font-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--oa-gold-deep);text-decoration:none;white-space:nowrap}
-.w-link:hover{color:var(--oa-ink);text-decoration:underline}
-.w-more{margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--oa-border)}
+/* masthead - short */
+.w-head{background:var(--oa-ink);color:var(--oa-card);border-bottom:3px solid var(--oa-gold)}
+.w-head-in{max-width:var(--oa-wrap);margin:0 auto;padding:2.5rem var(--oa-gutter) 2.2rem}
+.w-head .label{color:var(--oa-gold-light);margin-bottom:.8rem}
+.w-head h1{font-family:var(--oa-font-body);font-weight:600;font-size:clamp(1.9rem,3.4vw,2.7rem);line-height:1.06;letter-spacing:-.03em;color:var(--oa-card);margin:0;max-width:28ch}
+.w-head .lead{font-size:1rem;line-height:1.65;color:rgba(var(--oa-card-rgb),.74);max-width:60ch;margin:.8rem 0 0}
 
-/* ---------- books ---------- */
-.book-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.8rem,3.5vw,3.6rem);align-items:start}
-.book-cover-link{display:block;text-decoration:none;color:inherit}
-.book-cover-face{background:var(--oa-card);border:1px solid var(--oa-border-strong);border-top:3px solid var(--oa-gold);padding:2.2rem 1.8rem 1.8rem;min-height:25rem;display:flex;flex-direction:column;position:relative;transition:border-color .2s ease, background-color .2s ease}
-.book-cover-link:hover .book-cover-face,.book-cover-link:focus-visible .book-cover-face{border-color:var(--oa-gold);border-top-color:var(--oa-gold);background:#fdfaf2}
-.book-cover-link:focus-visible{outline:2px solid var(--oa-gold);outline-offset:4px}
-.book-cover-kicker{font-family:var(--oa-font-mono);font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oa-muted);margin:0 0 1.6rem}
-.book-cover-author{font-family:var(--oa-font-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--oa-gold-deep);margin:0}
-.book-cover-rule{width:2.4rem;height:1px;background:var(--oa-gold);margin:1.4rem 0 1.6rem;flex:0 0 auto}
-.book-cover-title{font-family:var(--oa-font-book);font-size:clamp(1.7rem,2.4vw,2.35rem);line-height:1.12;letter-spacing:-.01em;color:var(--oa-ink);margin:0;max-width:12ch;text-wrap:balance}
-.book-cover-sub{font-size:.96rem;line-height:1.7;color:var(--oa-body);margin:1.2rem 0 0;max-width:28ch}
-.book-cover-mark{margin:auto 0 0;padding-top:2rem;color:var(--oa-gold)}
-.book-cover-mark img{display:block;width:34px;height:34px}
-.book-cover-meta{padding-top:1.2rem}
-.book-cover-desc{font-size:.95rem;line-height:1.8;color:var(--oa-muted);margin:0 0 1.1rem;max-width:34ch}
-.book-cover-foot{display:flex;flex-direction:column;align-items:flex-start;gap:.75rem}
-.meta{font-family:var(--oa-font-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--oa-muted)}
+/* three plain jump links */
+.w-jump{border-bottom:1px solid var(--oa-border)}
+.w-jump-in{max-width:var(--oa-wrap);margin:0 auto;padding:.95rem var(--oa-gutter);display:flex;gap:2rem;flex-wrap:wrap;font-size:1rem;line-height:1.4}
+.w-jump a{color:var(--oa-ink);text-decoration:none;border-bottom:1px solid var(--oa-border-strong);padding-bottom:1px}
+.w-jump a:hover{color:var(--oa-gold-deep);border-bottom-color:var(--oa-gold);text-decoration:none}
 
-/* ---------- series ---------- */
-.series-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--oa-border)}
-.series-card{display:flex;flex-direction:column;padding:1.6rem 1.8rem 1.6rem 0;margin-right:1.8rem;border-bottom:1px solid var(--oa-border);text-decoration:none;color:inherit;min-height:15.5rem}
-.series-card:hover .series-title,.series-card:focus-visible .series-title{color:var(--oa-gold-deep)}
-.series-card:focus-visible{outline:2px solid var(--oa-gold);outline-offset:4px}
-.series-num{font-family:var(--oa-font-mono);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--oa-gold-deep);margin:0 0 .9rem}
-.series-title{font-size:1.28rem;line-height:1.2;letter-spacing:-.02em;color:var(--oa-ink);margin:0 0 .7rem;text-wrap:balance}
-.series-desc{font-size:.92rem;line-height:1.75;color:var(--oa-muted);margin:0 0 1.2rem;max-width:30ch}
-.series-featured{font-size:.88rem;line-height:1.65;color:var(--oa-body);margin:auto 0 .9rem;max-width:30ch}
-.series-featured-label{display:block;font-family:var(--oa-font-mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--oa-muted);margin-bottom:.3rem}
-.series-meta{font-family:var(--oa-font-mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--oa-muted)}
+/* sections - tight, rule-separated */
+.w-sec{padding:2.5rem 0 2.7rem;border-top:1px solid var(--oa-border)}
+.w-sec:first-of-type{border-top:0;padding-top:2.2rem}
+.w-sec-head{display:flex;align-items:baseline;gap:.6rem 1.4rem;flex-wrap:wrap;margin-bottom:1.3rem}
+.w-sec-head h2{font-size:1.45rem;line-height:1.15;letter-spacing:-.025em;margin:0;color:var(--oa-ink)}
+.w-sec-head .label{margin:0}
+.w-sec-note{font-size:1rem;line-height:1.65;color:var(--oa-muted);margin:0 0 1.2rem;max-width:64ch}
 
-/* ---------- collections ---------- */
-.collection-list{display:flex;flex-direction:column}
-.collection{display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:2rem 4rem;padding:2rem 0;border-top:1px solid var(--oa-border);align-items:start}
-.collection:last-child{border-bottom:1px solid var(--oa-border)}
-.collection-head{display:grid;grid-template-columns:2.2rem minmax(0,1fr) auto;gap:0 1rem;align-items:start}
-.collection-num{font-family:var(--oa-font-mono);font-size:.68rem;letter-spacing:.12em;color:var(--oa-gold-deep);padding-top:.35rem}
-.collection-title{font-size:1.45rem;line-height:1.15;letter-spacing:-.02em;margin:0 0 .55rem;color:var(--oa-ink)}
-.collection-desc{font-size:.94rem;line-height:1.75;color:var(--oa-muted);margin:0;max-width:32ch}
-.collection-meta{padding-top:.4rem;justify-self:end}
-.collection-picks{list-style:none;margin:0 0 1.1rem;padding:0}
-.collection-picks li{border-bottom:1px solid var(--oa-border)}
-.collection-picks li:last-child{border-bottom:none}
-.collection-picks a{display:grid;grid-template-columns:2.4rem minmax(0,1fr);gap:1rem;padding:.8rem 0;text-decoration:none;color:var(--oa-ink);align-items:baseline}
-.collection-picks a:hover .pick-t,.collection-picks a:focus-visible .pick-t{color:var(--oa-gold-deep)}
-.collection-picks a:focus-visible{outline:2px solid var(--oa-gold);outline-offset:3px}
-.pick-n{font-family:var(--oa-font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--oa-muted)}
-.pick-t{font-size:1rem;line-height:1.45;color:var(--oa-body)}
-.collection-link{display:inline-block}
+/* reading links - normal text face, 16px */
+.w-link{font-family:var(--oa-font-body);font-size:1rem;line-height:1.5;color:var(--oa-gold-deep);text-decoration:none}
+.w-link:hover{color:var(--oa-ink);text-decoration:underline;text-underline-offset:.18em}
+.w-link--quiet{color:var(--oa-muted)}
+.w-link--quiet:hover{color:var(--oa-ink)}
+.w-link--strong{font-weight:600;color:var(--oa-ink);border-bottom:1px solid var(--oa-gold);padding-bottom:1px}
+.w-link--strong:hover{color:var(--oa-gold-deep);text-decoration:none}
+.w-links{display:flex;gap:1.7rem;flex-wrap:wrap;align-items:baseline;margin:0}
 
-.archive-note{margin-top:2.4rem;padding-top:1.4rem}
-.archive-note-text{font-size:.94rem;line-height:1.8;color:var(--oa-muted);max-width:44ch;margin:0;display:flex;gap:.9rem;align-items:flex-start}
-.archive-note-mark{width:1.4rem;height:1px;background:var(--oa-gold);flex:0 0 auto;margin-top:.8rem}
-.archive-note a{color:var(--oa-gold-deep)}
+/* books */
+.book-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem 2rem}
+.book{display:flex;flex-direction:column;gap:.85rem}
+.book-cover{display:flex;flex-direction:column;flex:1;background:var(--oa-card);border:1px solid var(--oa-border-strong);border-top:3px solid var(--oa-gold);padding:1.6rem 1.5rem 1.4rem;min-height:19rem;color:inherit;text-decoration:none;transition:border-color .18s ease}
+.book-cover:hover{border-color:var(--oa-gold);border-top-color:var(--oa-gold);text-decoration:none}
+.book-cover:focus-visible{outline:2px solid var(--oa-gold);outline-offset:3px}
+.book-kicker{font-family:var(--oa-font-mono);font-size:.63rem;letter-spacing:.2em;text-transform:uppercase;color:var(--oa-muted);margin:0 0 1.3rem}
+.book-author{font-family:var(--oa-font-mono);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--oa-gold-deep);margin:0}
+.book-rule{width:2rem;height:1px;background:var(--oa-gold);margin:1.1rem 0 1.3rem}
+.book-title{font-family:var(--oa-font-book);font-weight:600;font-size:clamp(1.5rem,2.2vw,2rem);line-height:1.14;letter-spacing:-.01em;color:var(--oa-ink);margin:0;text-wrap:balance}
+.book-sub{font-size:.94rem;line-height:1.6;color:var(--oa-muted);margin:.9rem 0 0;max-width:30ch}
+.book-mark{margin:auto 0 0;padding-top:1.6rem}
+.book-mark img{display:block;width:30px;height:30px}
+.book-desc{font-size:1rem;line-height:1.6;color:var(--oa-body);margin:0;max-width:40ch}
+.book-links{display:flex;align-items:baseline;gap:1.4rem;flex-wrap:wrap;margin-top:auto}
 
-/* ---------- responsive ---------- */
-@media(max-width:1100px){
-  .book-grid{grid-template-columns:1fr;gap:2.8rem}
-  .book-cover{display:grid;grid-template-columns:minmax(0,20rem) minmax(0,1fr);gap:1.6rem 2rem;align-items:start}
-  .book-cover-meta{padding-top:.4rem}
-  .book-cover-desc{max-width:38ch}
-  .series-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+/* equal cover heights on desktop (rows shared between the three cards) */
+@supports (grid-template-rows:subgrid){
+  .book-grid{grid-template-rows:auto auto auto}
+  .book{display:grid;grid-template-rows:subgrid;grid-row:span 3;gap:0;row-gap:.85rem}
+  .book-cover{min-height:19rem}
 }
-@media(max-width:860px){
-  .w-section-head{grid-template-columns:1fr;gap:.8rem}
-  .w-section-note{justify-self:start;max-width:40ch}
-  .collection{grid-template-columns:1fr;gap:1.2rem}
-  .collection-meta{display:none}
+
+/* featured essay */
+.feature{border-top:1px solid var(--oa-border-strong);padding-top:1.15rem}
+.feature-kicker{font-family:var(--oa-font-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--oa-muted);margin:0}
+.feature-title{font-size:clamp(1.3rem,2vw,1.6rem);line-height:1.25;letter-spacing:-.02em;color:var(--oa-ink);margin:.5rem 0 .65rem;max-width:40ch;text-wrap:balance}
+.feature-teaser{font-size:1rem;line-height:1.7;color:var(--oa-body);margin:0 0 1rem;max-width:68ch}
+
+/* signal */
+.signal-note{font-size:1rem;line-height:1.7;color:var(--oa-body);margin:0 0 1rem;max-width:68ch}
+
+/* compact entries */
+.w-more{list-style:none;margin:0 0 1.5rem;border-top:1px solid var(--oa-border)}
+.w-more li{display:grid;grid-template-columns:14rem minmax(0,1fr);gap:.3rem 1.4rem;padding:.85rem 0;border-bottom:1px solid var(--oa-border);align-items:baseline}
+.w-more a{font-family:var(--oa-font-body);font-size:1rem;font-weight:500;color:var(--oa-ink);text-decoration:none}
+.w-more a:hover{color:var(--oa-gold-deep);text-decoration:underline;text-underline-offset:.18em}
+.w-more span{font-size:1rem;line-height:1.55;color:var(--oa-muted)}
+
+/* full archive */
+.w-archive{margin:0;font-size:1rem;line-height:1.7;color:var(--oa-muted);max-width:66ch;text-wrap:pretty}
+.w-archive a{color:var(--oa-gold-deep);text-decoration:none;border-bottom:1px solid var(--oa-border-strong);white-space:nowrap}
+.w-archive a:hover{color:var(--oa-ink);border-bottom-color:var(--oa-gold);text-decoration:none}
+
+@media(max-width:1024px){
+  .book-grid{grid-template-columns:1fr;gap:1.7rem}
+  .book{display:flex;flex-direction:column;gap:.85rem}
+  .book-cover{min-height:0}
+  .book-mark{padding-top:1.4rem}
+  .book-links{margin-top:.2rem}
+  .book-desc{max-width:62ch}
 }
-@media(max-width:680px){
-  .book-cover{grid-template-columns:1fr;gap:0}
-  .book-cover-face{min-height:20rem}
-  .series-grid{grid-template-columns:1fr}
-  .series-card{margin-right:0;padding-right:0;min-height:0}
-  .collection-head{grid-template-columns:1.8rem minmax(0,1fr)}
-  .collection-num{padding-top:.25rem}
-}
-@media(max-width:480px){
-  .w-hero h1{max-width:none}
-  .book-cover-face{min-height:17rem;padding:1.7rem 1.4rem 1.4rem}
-  .book-cover-title{font-size:1.75rem;max-width:none}
+@media(max-width:600px){
+  .w-head-in{padding:1.9rem var(--oa-gutter) 1.8rem}
+  .w-jump-in{gap:1.1rem 1.4rem;font-size:.96rem}
+  .w-sec{padding:2rem 0 2.1rem}
+  .w-sec:first-of-type{padding-top:1.8rem}
+  .book-cover{padding:1.4rem 1.3rem 1.2rem}
+  .book-title{font-size:1.6rem}
+  .book-sub,.book-desc{max-width:none}
+  .w-more li{grid-template-columns:1fr;gap:.15rem}
+  .feature-title,.signal-note,.feature-teaser{max-width:none}
 }
 @media(prefers-reduced-motion:reduce){
-  .book-cover-face{transition:none}
+  .book-cover{transition:none}
 }
-</style></style>
+</style>
 </head>
 <body>
 
@@ -140,233 +136,141 @@
   </div>
 </nav>
 
-<header class="w-hero">
-  <div class="w-hero-in">
-    <p class="eyebrow">The writing</p>
-    <h1>Work in public.</h1>
-    <p class="lead">Three books, six essay series, and a body of field notes &mdash; written from practice, revised in the open, free to read. This is the argument behind the practice.</p>
+<header class="w-head">
+  <div class="w-head-in">
+    <p class="label">The writing</p>
+    <h1>Books, essays, notes.</h1>
+    <p class="lead">The argument behind the practice, written in public and free to read.</p>
   </div>
 </header>
+
+<div class="w-jump">
+  <div class="w-jump-in">
+    <a href="#books">Books</a>
+    <a href="#series">Thought Series</a>
+    <a href="#signal">Signal</a>
+  </div>
+</div>
 
 <main>
 
   <!-- BOOKS -->
-  <section class="w-band" id="books" aria-labelledby="books-heading">
+  <section class="w-sec" id="books" aria-labelledby="books-heading">
     <div class="wrap">
-      <div class="w-section-head">
-        <div>
-          <p class="label">The books</p>
-          <h2 id="books-heading">Three books.</h2>
-        </div>
-        <p class="w-section-note">Written in public and revised in public. The first release follows from March 2027; the drafts are live now.</p>
+      <div class="w-sec-head">
+        <p class="label">Books</p>
+        <h2 id="books-heading">Three books</h2>
       </div>
 
       <div class="book-grid">
 
-        <article class="book-cover">
-          <a class="book-cover-link" href="https://framework.ordoanimi.com/publications/book/">
-            <div class="book-cover-face">
-              <p class="book-cover-kicker">OrdoAnimi</p>
-              <p class="book-cover-author">P. A. Myint</p>
-              <div class="book-cover-rule" aria-hidden="true"></div>
-              <h3 class="book-cover-title">Where Architecture Truly Creates Value</h3>
-              <p class="book-cover-sub">On clarity, decisions, and the structures that let organisations move</p>
-              <p class="book-cover-mark" aria-hidden="true"><img src="/mark.svg" alt="" width="34" height="34"></p>
-            </div>
+        <article class="book">
+          <a class="book-cover" href="https://framework.ordoanimi.com/publications/book/">
+            <p class="book-kicker">OrdoAnimi</p>
+            <p class="book-author">P. A. Myint</p>
+            <span class="book-rule" aria-hidden="true"></span>
+            <h3 class="book-title">Where Architecture Truly Creates Value</h3>
+            <p class="book-sub">On clarity, decisions, and the structures that let organisations move</p>
+            <p class="book-mark" aria-hidden="true"><img src="/mark.svg" alt="" width="30" height="30"></p>
           </a>
-          <div class="book-cover-meta">
-            <p class="book-cover-desc">A structural argument: organisations slow down not for lack of effort, but because they are designed to let ambiguity survive. Fifty chapters on the decisions that make architecture real.</p>
-            <div class="book-cover-foot">
-              <span class="meta">50 chapters &middot; in revision</span>
-              <a class="w-link" href="https://framework.ordoanimi.com/publications/book/preface.html">Begin with the preface <span aria-hidden="true">&rarr;</span></a>
-            </div>
-          </div>
+          <p class="book-desc">Organisations slow down not for lack of effort, but because they are designed to let ambiguity survive.</p>
+          <p class="book-links">
+            <a class="w-link w-link--strong" href="https://framework.ordoanimi.com/publications/book/preface.html">Start reading</a>
+            <a class="w-link w-link--quiet" href="https://framework.ordoanimi.com/publications/book/">Contents</a>
+          </p>
         </article>
 
-        <article class="book-cover">
-          <a class="book-cover-link" href="https://framework.ordoanimi.com/publications/reading-the-map/">
-            <div class="book-cover-face">
-              <p class="book-cover-kicker">OrdoAnimi</p>
-              <p class="book-cover-author">P. A. Myint</p>
-              <div class="book-cover-rule" aria-hidden="true"></div>
-              <h3 class="book-cover-title">Reading the Map</h3>
-              <p class="book-cover-sub">A navigation guide to enterprise architecture for everyone in IT</p>
-              <p class="book-cover-mark" aria-hidden="true"><img src="/mark.svg" alt="" width="34" height="34"></p>
-            </div>
+        <article class="book">
+          <a class="book-cover" href="https://framework.ordoanimi.com/publications/reading-the-map/">
+            <p class="book-kicker">OrdoAnimi</p>
+            <p class="book-author">P. A. Myint</p>
+            <span class="book-rule" aria-hidden="true"></span>
+            <h3 class="book-title">Reading the Map</h3>
+            <p class="book-sub">A navigation guide to enterprise architecture for everyone in IT</p>
+            <p class="book-mark" aria-hidden="true"><img src="/mark.svg" alt="" width="30" height="30"></p>
           </a>
-          <div class="book-cover-meta">
-            <p class="book-cover-desc">The frameworks, diagrams and language of enterprise architecture, made readable. A field guide for the people who work around architects and want to see what architects see.</p>
-            <div class="book-cover-foot">
-              <span class="meta">54 chapters &middot; in revision</span>
-              <a class="w-link" href="https://framework.ordoanimi.com/publications/reading-the-map/00_introduction.html">Begin with the introduction <span aria-hidden="true">&rarr;</span></a>
-            </div>
-          </div>
+          <p class="book-desc">The frameworks, diagrams and language of enterprise architecture, made readable for the people who work around architects.</p>
+          <p class="book-links">
+            <a class="w-link w-link--strong" href="https://framework.ordoanimi.com/publications/reading-the-map/00_introduction.html">Start reading</a>
+            <a class="w-link w-link--quiet" href="https://framework.ordoanimi.com/publications/reading-the-map/">Contents</a>
+          </p>
         </article>
 
-        <article class="book-cover">
-          <a class="book-cover-link" href="https://framework.ordoanimi.com/publications/holding-the-line/">
-            <div class="book-cover-face">
-              <p class="book-cover-kicker">OrdoAnimi</p>
-              <p class="book-cover-author">P. A. Myint</p>
-              <div class="book-cover-rule" aria-hidden="true"></div>
-              <h3 class="book-cover-title">Holding the Line</h3>
-              <p class="book-cover-sub">On conviction, trust, and the discipline of leadership</p>
-              <p class="book-cover-mark" aria-hidden="true"><img src="/mark.svg" alt="" width="34" height="34"></p>
-            </div>
+        <article class="book">
+          <a class="book-cover" href="https://framework.ordoanimi.com/publications/holding-the-line/">
+            <p class="book-kicker">OrdoAnimi</p>
+            <p class="book-author">P. A. Myint</p>
+            <span class="book-rule" aria-hidden="true"></span>
+            <h3 class="book-title">Holding the Line</h3>
+            <p class="book-sub">On conviction, trust, and the discipline of leadership</p>
+            <p class="book-mark" aria-hidden="true"><img src="/mark.svg" alt="" width="30" height="30"></p>
           </a>
-          <div class="book-cover-meta">
-            <p class="book-cover-desc">Leadership as the conviction to create clarity, extend trust, own decisions and hold the line. Thirty chapters on the human cost of indecision and the discipline of standing behind the work.</p>
-            <div class="book-cover-foot">
-              <span class="meta">30 chapters &middot; in revision</span>
-              <a class="w-link" href="https://framework.ordoanimi.com/publications/holding-the-line/prologue.html">Begin with the prologue <span aria-hidden="true">&rarr;</span></a>
-            </div>
-          </div>
+          <p class="book-desc">Leadership as the conviction to create clarity, extend trust, own decisions and hold the line.</p>
+          <p class="book-links">
+            <a class="w-link w-link--strong" href="https://framework.ordoanimi.com/publications/holding-the-line/prologue.html">Start reading</a>
+            <a class="w-link w-link--quiet" href="https://framework.ordoanimi.com/publications/holding-the-line/">Contents</a>
+          </p>
         </article>
 
       </div>
     </div>
   </section>
+
   <!-- SERIES -->
-  <section class="w-band w-band--tint" id="series" aria-labelledby="series-heading">
+  <section class="w-sec" id="series" aria-labelledby="series-heading">
     <div class="wrap">
-      <div class="w-section-head">
-        <div>
-          <p class="label">The essays</p>
-          <h2 id="series-heading">The Thought Series.</h2>
-        </div>
-        <p class="w-section-note">Six series, one argument: architecture as a decision system, and what that asks of the people who hold it. Thirty-one essays.</p>
+      <div class="w-sec-head">
+        <p class="label">The essays</p>
+        <h2 id="series-heading">Thought Series</h2>
       </div>
 
-      <div class="series-grid">
-
-        <a class="series-card" href="https://framework.ordoanimi.com/publications/thought-series/series-01/">
-          <p class="series-num">Series 01</p>
-          <h3 class="series-title">Foundations</h3>
-          <p class="series-desc">What architecture is for, what destroys it, and what makes it work. Clarity, decisions, and the discipline that holds them.</p>
-          <p class="series-featured"><span class="series-featured-label">Begin with</span> Where Architecture Truly Creates Value</p>
-          <span class="series-meta">5 essays &middot; published</span>
-        </a>
-
-        <a class="series-card" href="https://framework.ordoanimi.com/publications/thought-series/series-02/">
-          <p class="series-num">Series 02</p>
-          <h3 class="series-title">Decision Throughput</h3>
-          <p class="series-desc">When decisions are clear but delivery has no pulse. How ownership, authority and momentum actually move.</p>
-          <p class="series-featured"><span class="series-featured-label">Begin with</span> When Decisions Are Clear - but Delivery Has No Pulse</p>
-          <span class="series-meta">5 essays &middot; published</span>
-        </a>
-
-        <a class="series-card" href="https://framework.ordoanimi.com/publications/thought-series/series-03/">
-          <p class="series-num">Series 03</p>
-          <h3 class="series-title">The Architecture Operating System</h3>
-          <p class="series-desc">From archive to operating system. Guardrails, constraints and the structures that make architecture executable.</p>
-          <p class="series-featured"><span class="series-featured-label">Begin with</span> From Archive to Operating System</p>
-          <span class="series-meta">8 essays &middot; published</span>
-        </a>
-
-        <a class="series-card" href="https://framework.ordoanimi.com/publications/thought-series/series-04/">
-          <p class="series-num">Series 04</p>
-          <h3 class="series-title">Architecture as a Decision System</h3>
-          <p class="series-desc">The repository trap, authority design, constraint infrastructure and deviation visibility &mdash; the mechanics of a system that decides.</p>
-          <p class="series-featured"><span class="series-featured-label">Begin with</span> Architecture as a Decision System</p>
-          <span class="series-meta">6 essays &middot; published</span>
-        </a>
-
-        <a class="series-card" href="https://framework.ordoanimi.com/publications/thought-series/series-05/">
-          <p class="series-num">Series 05</p>
-          <h3 class="series-title">The Implementation Arc</h3>
-          <p class="series-desc">Reading the room, choosing the first domain, and building the political and practical architecture that makes the work stick.</p>
-          <p class="series-featured"><span class="series-featured-label">Begin with</span> Reading the Room</p>
-          <span class="series-meta">6 essays &middot; published</span>
-        </a>
-
-        <a class="series-card" href="https://framework.ordoanimi.com/publications/thought-series/series-06/">
-          <p class="series-num">Series 06</p>
-          <h3 class="series-title">Before the Decision</h3>
-          <p class="series-desc">On the signal that arrives before the decision is made &mdash; and the cost of not hearing it. The final series, in preparation.</p>
-          <p class="series-featured"><span class="series-featured-label">Read now</span> Before the Decision</p>
-          <span class="series-meta">1 essay live &middot; in preparation</span>
-        </a>
-
-      </div>
-
-      <p class="w-more"><a class="w-link" href="https://framework.ordoanimi.com/publications/thought-series/">Browse all six series <span aria-hidden="true">&rarr;</span></a></p>
+      <article class="feature">
+        <p class="feature-kicker">Series 01 &middot; Foundations</p>
+        <h3 class="feature-title">The Architectural Decision Log: The Spine of Modern Architecture</h3>
+        <p class="feature-teaser">For years, organisations have mistaken documentation for architecture. The decision log is the difference between a record of what was built and a system that decides what gets built.</p>
+        <p class="w-links">
+          <a class="w-link w-link--strong" href="https://framework.ordoanimi.com/publications/thought-series/series-01/1.5-the-architectural-decision-log.html">Read the essay</a>
+          <a class="w-link w-link--quiet" href="https://framework.ordoanimi.com/publications/thought-series/">Explore all six series</a>
+        </p>
+      </article>
     </div>
   </section>
-  <!-- SIGNAL / FIELD NOTES / PAPERS -->
-  <section class="w-band" id="collections" aria-labelledby="collections-heading">
+
+  <!-- SIGNAL -->
+  <section class="w-sec" id="signal" aria-labelledby="signal-heading">
     <div class="wrap">
-      <div class="w-section-head">
-        <div>
-          <p class="label">From the field</p>
-          <h2 id="collections-heading">Notes and papers.</h2>
-        </div>
-        <p class="w-section-note">Shorter observations from the work, and the longer papers written for a specific question.</p>
+      <div class="w-sec-head">
+        <p class="label">Practitioner writing</p>
+        <h2 id="signal-heading">Signal</h2>
+      </div>
+      <p class="signal-note">Short posts from the field &mdash; the pattern that shows up before a decision is made, and the cost of not hearing it. Best read in order.</p>
+      <p class="w-links">
+        <a class="w-link w-link--strong" href="https://framework.ordoanimi.com/publications/signal/post-01-executing-a-guess.html">Start with Executing a Guess</a>
+        <a class="w-link w-link--quiet" href="https://framework.ordoanimi.com/publications/signal/">Browse Signal</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- FIELD NOTES / PAPERS / ARCHIVE -->
+  <section class="w-sec" id="more" aria-labelledby="more-heading">
+    <div class="wrap">
+      <div class="w-sec-head">
+        <p class="label">Also</p>
+        <h2 id="more-heading">Notes and papers</h2>
       </div>
 
-      <div class="collection-list">
+      <ul class="w-more">
+        <li>
+          <a href="https://framework.ordoanimi.com/publications/field-notes/">Field Notes</a>
+          <span>First-person notes written from the worksite, while the work was happening.</span>
+        </li>
+        <li>
+          <a href="https://framework.ordoanimi.com/publications/it-governance-working-paper-may-2026/">Working Papers</a>
+          <span>Longer pieces written for a specific question &mdash; governance, cross-border data, AI and client data.</span>
+        </li>
+      </ul>
 
-        <article class="collection">
-          <div class="collection-head">
-            <p class="collection-num">01</p>
-            <div>
-              <h3 class="collection-title">Signal</h3>
-              <p class="collection-desc">Nineteen short posts on what the Friday table taught me about decisions that never get made. A sequence, best read in order.</p>
-            </div>
-            <span class="meta collection-meta">19 posts</span>
-          </div>
-          <div class="collection-body">
-            <ol class="collection-picks">
-              <li><a href="https://framework.ordoanimi.com/publications/signal/post-01-executing-a-guess.html"><span class="pick-n">01</span><span class="pick-t">Executing a Guess</span></a></li>
-              <li><a href="https://framework.ordoanimi.com/publications/signal/post-02-organisational-amnesia-first-kind.html"><span class="pick-n">02</span><span class="pick-t">Organisational Amnesia: The First Kind</span></a></li>
-              <li><a href="https://framework.ordoanimi.com/publications/signal/post-13-what-this-series-has-actually-been-about.html"><span class="pick-n">13</span><span class="pick-t">What This Series Has Actually Been About</span></a></li>
-            </ol>
-            <a class="w-link collection-link" href="https://framework.ordoanimi.com/publications/signal/">Read Signal from the beginning <span aria-hidden="true">&rarr;</span></a>
-          </div>
-        </article>
-
-        <article class="collection">
-          <div class="collection-head">
-            <p class="collection-num">02</p>
-            <div>
-              <h3 class="collection-title">Field Notes</h3>
-              <p class="collection-desc">First-person notes written from the worksite, while the work was happening &mdash; on executable architecture, judgement, and the operating model.</p>
-            </div>
-            <span class="meta collection-meta">7 notes</span>
-          </div>
-          <div class="collection-body">
-            <ul class="collection-picks">
-              <li><a href="https://framework.ordoanimi.com/publications/field-notes/when-architecture-becomes-executable.html"><span class="pick-n">&mdash;</span><span class="pick-t">When Architecture Becomes Executable</span></a></li>
-              <li><a href="https://framework.ordoanimi.com/publications/field-notes/when-judgement-becomes-the-bottleneck.html"><span class="pick-n">&mdash;</span><span class="pick-t">When Judgement Becomes the Bottleneck</span></a></li>
-              <li><a href="https://framework.ordoanimi.com/publications/field-notes/when-the-loop-becomes-the-operating-model.html"><span class="pick-n">&mdash;</span><span class="pick-t">When the Loop Becomes the Operating Model</span></a></li>
-            </ul>
-            <a class="w-link collection-link" href="https://framework.ordoanimi.com/publications/field-notes/">Browse the field notes <span aria-hidden="true">&rarr;</span></a>
-          </div>
-        </article>
-
-        <article class="collection">
-          <div class="collection-head">
-            <p class="collection-num">03</p>
-            <div>
-              <h3 class="collection-title">Working papers</h3>
-              <p class="collection-desc">Longer pieces written for a specific question &mdash; governance frameworks, cross-border data, and the policy position on AI and client data.</p>
-            </div>
-            <span class="meta collection-meta">3 papers</span>
-          </div>
-          <div class="collection-body">
-            <ul class="collection-picks">
-              <li><a href="https://framework.ordoanimi.com/publications/it-governance-working-paper-may-2026/index.html"><span class="pick-n">&mdash;</span><span class="pick-t">A Comparative Analysis of IT Governance Frameworks</span></a></li>
-              <li><a href="https://framework.ordoanimi.com/publications/trans-pacific-addendum-may-2026/index.html"><span class="pick-n">&mdash;</span><span class="pick-t">Trans-Pacific Architecture Addendum</span></a></li>
-              <li><a href="https://framework.ordoanimi.com/policies/ai-and-client-data-usage-policy/"><span class="pick-n">&mdash;</span><span class="pick-t">AI and Client Data Usage Policy</span></a></li>
-            </ul>
-            <a class="w-link collection-link" href="https://framework.ordoanimi.com/publications/">See all publications <span aria-hidden="true">&rarr;</span></a>
-          </div>
-        </article>
-
-      </div>
-
-      <div class="archive-note">
-        <p class="archive-note-text"><span class="archive-note-mark" aria-hidden="true"></span>Looking for a specific piece? The <a href="https://framework.ordoanimi.com/publications/">complete publications index</a> holds every chapter, essay and note &mdash; 207 pieces, all free to read.</p>
-      </div>
+      <p class="w-archive"><a href="https://framework.ordoanimi.com/publications/">Full archive</a> &mdash; every chapter, essay and note, free to read.</p>
     </div>
   </section>
 
