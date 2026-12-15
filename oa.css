@@ -56,6 +56,9 @@ strong{font-weight:600;color:var(--oa-ink)}
 .band--dark strong{color:var(--oa-on-dark)}
 .band--dark a{color:var(--oa-gold-light)}
 .band--dark a:hover{color:var(--oa-card)}
+.band--dark .btn--gold,.band--dark .btn--gold:hover{color:var(--oa-ink)}
+.band--dark .rail .step{color:var(--oa-gold-light)}
+.band--dark .rail .rail-title{color:rgba(var(--oa-card-rgb),.64)}
 .band--dark .label,.band--dark .eyebrow{color:var(--oa-gold-light)}
 .band--sunken{background:var(--oa-sunken);border-top:1px solid var(--oa-border);border-bottom:1px solid var(--oa-border)}
 .rule{border-top:1px solid var(--oa-border)}
@@ -99,10 +102,11 @@ strong{font-weight:600;color:var(--oa-ink)}
 @media(max-width:780px){
   .nav-toggle{display:block}
   .nav-links{display:none;position:fixed;top:var(--oa-nav-height);left:0;right:0;flex-direction:column;align-items:flex-start;gap:0;background:var(--oa-ink);border-bottom:1px solid rgba(var(--oa-card-rgb),.13);padding:.5rem var(--oa-gutter) 1.4rem;z-index:59}
-  .nav-links li{width:100%;padding:.8rem 0;border-bottom:1px solid rgba(var(--oa-card-rgb),.08)}
+  .nav-links li{width:100%;padding:0;border-bottom:1px solid rgba(var(--oa-card-rgb),.08)}
   .nav-links li:last-child{border-bottom:0}
+  .nav-links a{display:block;padding:.8rem 0}
   .nav-toggle-input:checked ~ .nav-links{display:flex}
-  .nav-cta{display:inline-block;margin-top:.6rem}
+  .nav-cta{display:inline-block;margin-top:.6rem;padding:.75rem 1.05rem}
 }
 
 /* ---------- buttons ---------- */
@@ -146,7 +150,7 @@ strong{font-weight:600;color:var(--oa-ink)}
 
 /* ---------- offers ---------- */
 .offers{display:flex;flex-direction:column;border-top:1px solid var(--oa-border-strong)}
-.offer{display:grid;grid-template-columns:minmax(0,1fr) 138px 178px;gap:1.1rem 2rem;padding:1.75rem 0;border-bottom:1px solid var(--oa-border);align-items:start;transition:background .16s}
+.offer{display:grid;grid-template-columns:minmax(0,1fr) 210px 130px;gap:1.1rem 2rem;padding:1.75rem 0;border-bottom:1px solid var(--oa-border);align-items:start;transition:background .16s}
 .offer:hover{background:var(--oa-card)}
 .offer-main{display:flex;flex-direction:column;gap:.5rem}
 .offer h3{font-size:1.3rem}
@@ -168,14 +172,22 @@ strong{font-weight:600;color:var(--oa-ink)}
 
 /* ---------- work rows ---------- */
 .worklist{display:flex;flex-direction:column}
-.workitem{display:grid;grid-template-columns:62px minmax(0,1fr) 210px;gap:1.4rem;padding:1.65rem 0;border-bottom:1px solid rgba(var(--oa-card-rgb),.16);color:inherit}
+/* light ground by default; the dark band overrides below */
+.workitem{display:grid;grid-template-columns:62px minmax(0,1fr) 210px;gap:1.4rem;padding:1.65rem 0;border-bottom:1px solid var(--oa-border);color:inherit}
 .workitem:hover{text-decoration:none}
-.workitem:hover h3{color:var(--oa-gold-light)}
-.workitem .yr{font-family:var(--oa-font-mono);font-size:.75rem;letter-spacing:.05em;color:var(--oa-gold-light);padding-top:.3rem}
-.workitem h3{color:var(--oa-card);font-size:clamp(1.12rem,1.8vw,1.5rem);transition:color .16s}
-.workitem .client{font-family:var(--oa-font-mono);font-size:.7rem;letter-spacing:.11em;text-transform:uppercase;color:rgba(var(--oa-card-rgb),.5);margin-bottom:.45rem}
-.workitem p{color:rgba(var(--oa-card-rgb),.66);font-size:.92rem;margin-top:.45rem;max-width:54ch}
-.workitem .metric{font-family:var(--oa-font-mono);font-size:.71rem;letter-spacing:.04em;color:rgba(var(--oa-card-rgb),.76);text-align:right;line-height:1.7}
+.workitem:hover h3{color:var(--oa-gold-deep)}
+.workitem .yr{font-family:var(--oa-font-mono);font-size:.75rem;letter-spacing:.05em;color:var(--oa-gold-deep);padding-top:.3rem}
+.workitem h3{color:var(--oa-ink);font-size:clamp(1.12rem,1.8vw,1.5rem);transition:color .16s}
+.workitem .client{font-family:var(--oa-font-mono);font-size:.75rem;letter-spacing:.11em;text-transform:uppercase;color:var(--oa-muted);margin-bottom:.45rem}
+.workitem p{color:var(--oa-body);font-size:.95rem;margin-top:.45rem;max-width:54ch}
+.workitem .metric{font-family:var(--oa-font-mono);font-size:.75rem;letter-spacing:.04em;color:var(--oa-body);text-align:right;line-height:1.7}
+.band--dark .workitem{border-bottom-color:rgba(var(--oa-card-rgb),.16)}
+.band--dark .workitem:hover h3{color:var(--oa-gold-light)}
+.band--dark .workitem .yr{color:var(--oa-gold-light)}
+.band--dark .workitem h3{color:var(--oa-card)}
+.band--dark .workitem .client{color:rgba(var(--oa-card-rgb),.66)}
+.band--dark .workitem p{color:rgba(var(--oa-card-rgb),.74)}
+.band--dark .workitem .metric{color:rgba(var(--oa-card-rgb),.8)}
 @media(max-width:760px){
   .workitem{grid-template-columns:1fr;gap:.3rem}
   .workitem .metric{text-align:left;margin-top:.5rem}
@@ -226,6 +238,7 @@ strong{font-weight:600;color:var(--oa-ink)}
 .contact-in{max-width:var(--oa-wrap);margin:0 auto;padding:clamp(3.4rem,7vw,5.4rem) var(--oa-gutter);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2.5rem;align-items:end}
 .contact h2{color:var(--oa-card);max-width:17ch}
 .contact p{color:rgba(var(--oa-card-rgb),.68);margin-top:1rem;max-width:46ch}
+.contact .contact-reply{font-family:var(--oa-font-body);font-size:.95rem;line-height:1.6;color:rgba(var(--oa-card-rgb),.74);margin-top:.85rem;max-width:46ch}
 .contact .big{display:inline-block;font-family:var(--oa-font-display);font-size:clamp(1.1rem,2.3vw,1.8rem);font-weight:600;letter-spacing:-.03em;color:var(--oa-gold-light);margin-top:2rem;border-bottom:1px solid rgba(var(--oa-gold-rgb),.4)}
 .contact .big:hover{color:var(--oa-card);text-decoration:none}
 .contact .label{color:var(--oa-gold-light)}
@@ -268,4 +281,25 @@ strong{font-weight:600;color:var(--oa-ink)}
   .cover-in{gap:.85rem;padding:1.2rem var(--oa-gutter)}
   .cover-rule{display:none}
   .cover-desc{display:none}
+}
+
+/* ---------- type floor ----------
+   Nothing in labels or meta below 12px. The audience is 50+ and reads on laptops. */
+.eyebrow,.label,
+.rail .step,.rail .rail-title,
+.hero .avail,.hero-meta,.hero-proof span,
+.offer .for,.offer .duration,.offer .go,.offer-more span:last-child,.indep,
+.step .n,.tile .k,.tile .go,
+.cs-back,.cs-facts dt,
+.footer h4,.footer-base{font-size:.75rem}
+.cover-desc{font-size:clamp(.72rem,.95vw,.78rem)}
+
+/* footer contrast: the small print was 3.2-3.9:1 */
+.footer h4{color:rgba(var(--oa-card-rgb),.6)}
+.footer-base{color:rgba(var(--oa-card-rgb),.55)}
+
+/* four tiles fill the row; three columns left a two-cell hole */
+@media(min-width:1101px){
+  .tiles{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .tile .k{letter-spacing:.06em}
 }
